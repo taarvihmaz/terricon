@@ -1,0 +1,658 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74e4c6f4700a4456e800963d5d320cf2, type: 3}
+  m_Name: WinterCourtAudioBank
+  m_EditorClassIdentifier: Assembly-CSharp::WinterCourtAudio.AudioBank
+  mixer: {fileID: 24100000, guid: b43361d896f434ba08a0e555951a8d87, type: 2}
+  cues:
+  - id: ambient_industrial_hum_loop
+    bus: 6
+    loop: 1
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 29d6f4d2ef1ad442e956f96b64466a0b, type: 3}
+      gain: 0.55
+      pitchRange: {x: 1, y: 1}
+  - id: ambient_winter_wind_loop
+    bus: 6
+    loop: 1
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 15b8c830fc75f428db198b03e3b05821, type: 3}
+      gain: 0.55
+      pitchRange: {x: 1, y: 1}
+  - id: boss_activation
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: dfd2f1443259c43e197812b3eead7603, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_attack_windup
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 44b7d6e30154341b6b3caddc515084ab, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_footstep_heavy
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 23bfc2a471efe495a8be19f7be6f1deb, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+  - id: boss_ground_slam
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 49968c50a17804038ab595072008ee81, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_phase_transition
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: ae7af8c9479e3443d97896bedf3babba, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_power_punch
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: b1cb631527b2246c59b68d508b82011d, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_ranged_attack
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 12d87861f02bf4d86beb6e51335a0046, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_ranged_charge
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 4f1b499f364ad4290a6f53b50d588b5a, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_shockwave
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 769144bcad5254543a699bcd8e976f1a, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: boss_shutdown
+    bus: 4
+    loop: 0
+    positional: 1
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 44a2fafd650354e92a795a7f7fcbdac8, type: 3}
+      gain: 0.85
+      pitchRange: {x: 0.97, y: 1.03}
+  - id: chest_common_open
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 5cf47d75645f64208a43a1acfb1ac5ab, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: chest_drop
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: a9be3d23c49b545828b1bc38ad5a7c77, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: chest_legendary_open
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: a4c6cc5fc2c86422fbba8c2dc2181458, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: chest_rare_open
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 2e898b1f3ac2e432abd36e9da3436df0, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: currency_pickup
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 4a03c9f1260a1427994a9c4bded11779, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: door_open
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 1b5948e944515404faafd533f0080208, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_activation
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 3efafcc3295064d8c956a6b00089ba6f, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_armor_hit
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 3
+    variants:
+    - clip: {fileID: 8300000, guid: 8e7b91056aa7d4c21b0fd39cfcc4354a, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_attack_windup
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 439503ce93736433ead1eef39ea5722d, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_block
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 5fd11c08ad31c41aea3d377dfe636599, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_destroyed
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 2704a88e8952d41319a3d7719c85ded1, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_footstep_heavy
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 3
+    variants:
+    - clip: {fileID: 8300000, guid: 6b00d16f30c524dc789222c708be7256, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+  - id: enemy_footstep_light
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 3
+    variants:
+    - clip: {fileID: 8300000, guid: 14c3891adc8b64cdfb22a39517d9ff81, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+  - id: enemy_heavy_attack
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: c1ed772efde104e51bb350c3fdb04546, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_punch
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: cff6366fad39b466db8cf40a04107e97, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_reload
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: b287d9849c99d43b8ad6e4f3a6cf4485, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_snow_cannon_fire
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 29bc502ad4411431594ec5f73404b586, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: enemy_wheel_movement_loop
+    bus: 3
+    loop: 1
+    positional: 1
+    voiceLimit: 3
+    variants:
+    - clip: {fileID: 8300000, guid: 8580e014586614417b729325fac07cde, type: 3}
+      gain: 0.55
+      pitchRange: {x: 1, y: 1}
+  - id: item_pickup
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: db309365c8c2c48e4a93e4cd2f3056af, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: music_boss_loop
+    bus: 1
+    loop: 1
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 2f57be53148a849709d6f7ef002dd75c, type: 3}
+      gain: 0.65
+      pitchRange: {x: 1, y: 1}
+  - id: music_combat_loop
+    bus: 1
+    loop: 1
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 66c1e21b3abda4f8ab5516dd15147a5a, type: 3}
+      gain: 0.65
+      pitchRange: {x: 1, y: 1}
+  - id: music_defeat
+    bus: 1
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: dc3cf69dcbd524c519f422acbcb4674d, type: 3}
+      gain: 0.65
+      pitchRange: {x: 1, y: 1}
+  - id: music_main_menu_loop
+    bus: 1
+    loop: 1
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 6650471bedaea44599c0d56b1855c9d5, type: 3}
+      gain: 0.65
+      pitchRange: {x: 1, y: 1}
+  - id: music_victory
+    bus: 1
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: c9f4f751ea0c34d08b8c6dd38fca2d98, type: 3}
+      gain: 0.65
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_damage
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: ac429c8f6c3fa4767bf42d19daa56303, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_dash
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 39ec5b329094e4695a506b503a84d143, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_footstep_snow
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: bad482bfabf754f65ae671b484c782f3, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+    - clip: {fileID: 8300000, guid: fd09abe4178244a938739ff8b77860bc, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+    - clip: {fileID: 8300000, guid: e3a448a6f98df4a11857ddfbddead371, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+    - clip: {fileID: 8300000, guid: 963e4204eb3094860b8586efa08eb153, type: 3}
+      gain: 0.65
+      pitchRange: {x: 0.94, y: 1.06}
+  - id: orbi_freeze
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: fe40298d49b2048418fbd4c47410c462, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_shutdown
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 770f0581eda0047768ae8367ff94f282, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_snowball_prepare
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: cf62c6fea5e164f5881d6c5c8ec704f0, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_snowball_ready
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: dab73c1b921f645dab22c8823386286e, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_snowball_throw
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: abf0c7af6970c4d5681114fc6564f060, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+    - clip: {fileID: 8300000, guid: f9a385920028a4c6193669253fc1d824, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+    - clip: {fileID: 8300000, guid: d5f59e8568749416bb3a54a77933ec89, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: orbi_unfreeze
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 92f2f1ed1b6774d6fb3d8658853ebdc2, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_victory
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 3c0bdd2ed21f746ed853d941b4aab4c4, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: snowball_electric_discharge
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 581d26b9846a84ac6a143031651c660e, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: snowball_heavy_impact
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 04b756bf40a8f4e8ebd24f84e3571515, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: snowball_hit_metal
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 3
+    variants:
+    - clip: {fileID: 8300000, guid: 12cbda8bc58b14864810b4591ed0375a, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: snowball_hit_wall
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 3
+    variants:
+    - clip: {fileID: 8300000, guid: 26730466e2cef406d951ed8eb7b1d700, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: snowball_ice_burst
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 466a0ffd55ba048558a7f64fd4483dad, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: snowball_magnetic_effect
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 19849582ac57d4cdaa77f534f169489f, type: 3}
+      gain: 0.8
+      pitchRange: {x: 0.96, y: 1.04}
+  - id: snowman_activation
+    bus: 3
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 7321d4ac8f6854fc082f7d38704a8836, type: 3}
+      gain: 0.8
+      pitchRange: {x: 1, y: 1}
+  - id: ui_click
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 6f4627fe27eb0436090f061c1c9ecea5, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: ui_defeat
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 3930e4155776a49e48922f7513159919, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: ui_error
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: e55c9111380454406a9fe69509c61c2f, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: ui_hover
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: b2006e1ab7b6d4edcb6b353f7417dba4, type: 3}
+      gain: 0.55
+      pitchRange: {x: 1, y: 1}
+  - id: ui_level_start
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 1509e0ebd1dc0465abad2115101beda2, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: ui_upgrade_purchase
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 32833e3d16a474adf997d77e1358645c, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: ui_victory
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 5041c6eaac2ed41e08a7481062944c89, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: wave_countdown
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 1
+    variants:
+    - clip: {fileID: 8300000, guid: 9e74eeea2c2a4dd183ebb8234bf71992, type: 3}
+      gain: 0.45
+      pitchRange: {x: 1, y: 1}
+  - id: upgrade_received
+    bus: 5
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 569e487e4a84e4dd1abc790fe90409cc, type: 3}
+      gain: 0.7
+      pitchRange: {x: 1, y: 1}
+  - id: orbi_sprint_step
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: bad482bfabf754f65ae671b484c782f3, type: 3}
+      gain: 0.77
+      pitchRange: {x: 1.12, y: 1.2}
+    - clip: {fileID: 8300000, guid: fd09abe4178244a938739ff8b77860bc, type: 3}
+      gain: 0.77
+      pitchRange: {x: 1.12, y: 1.2}
+    - clip: {fileID: 8300000, guid: e3a448a6f98df4a11857ddfbddead371, type: 3}
+      gain: 0.77
+      pitchRange: {x: 1.12, y: 1.2}
+    - clip: {fileID: 8300000, guid: 963e4204eb3094860b8586efa08eb153, type: 3}
+      gain: 0.77
+      pitchRange: {x: 1.12, y: 1.2}
+  - id: orbi_stamina_low
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: e55c9111380454406a9fe69509c61c2f, type: 3}
+      gain: 0.57
+      pitchRange: {x: 0.88, y: 0.93}
+  - id: snowball_charge_begin
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: dab73c1b921f645dab22c8823386286e, type: 3}
+      gain: 0.24
+      pitchRange: {x: 0.82, y: 0.9}
+  - id: snowball_charge_full
+    bus: 5
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 32833e3d16a474adf997d77e1358645c, type: 3}
+      gain: 0.5
+      pitchRange: {x: 1.17, y: 1.23}
+  - id: snowball_power_throw
+    bus: 2
+    loop: 0
+    positional: 0
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: abf0c7af6970c4d5681114fc6564f060, type: 3}
+      gain: 0.91
+      pitchRange: {x: 0.83, y: 0.9}
+    - clip: {fileID: 8300000, guid: f9a385920028a4c6193669253fc1d824, type: 3}
+      gain: 0.91
+      pitchRange: {x: 0.83, y: 0.9}
+    - clip: {fileID: 8300000, guid: d5f59e8568749416bb3a54a77933ec89, type: 3}
+      gain: 0.91
+      pitchRange: {x: 0.83, y: 0.9}
+  - id: snowball_stone_impact
+    bus: 2
+    loop: 0
+    positional: 1
+    voiceLimit: 2
+    variants:
+    - clip: {fileID: 8300000, guid: 04b756bf40a8f4e8ebd24f84e3571515, type: 3}
+      gain: 0.94
+      pitchRange: {x: 0.88, y: 0.94}

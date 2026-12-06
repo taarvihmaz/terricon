@@ -1,0 +1,1430 @@
+{
+  "nodes": [
+    {
+      "id": "core",
+      "branch": "core",
+      "type": "major",
+      "x": 235,
+      "y": 182,
+      "icon": "core",
+      "maxLevel": 1,
+      "basePrice": 0,
+      "priceStep": 0,
+      "amount": 0,
+      "prerequisites": [],
+      "tier": 0,
+      "route": [],
+      "title": {
+        "ru": "Сердце мастерской",
+        "en": "Workshop Core",
+        "kk": "Шеберхана өзегі"
+      },
+      "description": {
+        "ru": "Запускает мастерскую и открывает базовые улучшения.",
+        "en": "Starts the workshop and unlocks basic upgrades.",
+        "kk": "Шеберхананы іске қосып, бастапқы жетілдірулерді ашады."
+      }
+    },
+    {
+      "id": "impact",
+      "branch": "snowball",
+      "type": "basic",
+      "x": 193,
+      "y": 159,
+      "icon": "impact",
+      "maxLevel": 2,
+      "basePrice": 15,
+      "priceStep": 17,
+      "amount": 0.2,
+      "prerequisites": [
+        "core"
+      ],
+      "tier": 1,
+      "route": [
+        {
+          "x": 235,
+          "y": 182
+        },
+        {
+          "x": 218,
+          "y": 182
+        },
+        {
+          "x": 218,
+          "y": 159
+        },
+        {
+          "x": 193,
+          "y": 159
+        }
+      ],
+      "title": {
+        "ru": "Сила удара",
+        "en": "Impact",
+        "kk": "Соққы күші"
+      },
+      "description": {
+        "ru": "+20% базового урона снежка за ранг.",
+        "en": "+20% base snowball damage per rank.",
+        "kk": "Әр деңгей қар добының негізгі залалын 20% арттырады."
+      }
+    },
+    {
+      "id": "mass",
+      "branch": "snowball",
+      "type": "basic",
+      "x": 151,
+      "y": 159,
+      "icon": "mass",
+      "maxLevel": 2,
+      "basePrice": 14,
+      "priceStep": 14,
+      "amount": 0.15,
+      "prerequisites": [
+        "impact"
+      ],
+      "tier": 2,
+      "route": [
+        {
+          "x": 193,
+          "y": 159
+        },
+        {
+          "x": 151,
+          "y": 159
+        }
+      ],
+      "title": {
+        "ru": "Плотный снег",
+        "en": "Dense Snow",
+        "kk": "Тығыз қар"
+      },
+      "description": {
+        "ru": "+15% размера снежка и зоны попадания за ранг.",
+        "en": "+15% shot size and hit radius per rank.",
+        "kk": "Әр деңгей қар добы мен оның соғу аумағын 15% үлкейтеді."
+      }
+    },
+    {
+      "id": "velocity",
+      "branch": "snowball",
+      "type": "advanced",
+      "x": 108,
+      "y": 159,
+      "icon": "velocity",
+      "maxLevel": 2,
+      "basePrice": 17,
+      "priceStep": 16,
+      "amount": 0.2,
+      "prerequisites": [
+        "mass"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 151,
+          "y": 159
+        },
+        {
+          "x": 108,
+          "y": 159
+        }
+      ],
+      "title": {
+        "ru": "Быстрый бросок",
+        "en": "Fast Throw",
+        "kk": "Жылдам лақтыру"
+      },
+      "description": {
+        "ru": "+20% к скорости полёта за ранг.",
+        "en": "+20% projectile flight speed per rank.",
+        "kk": "Әр деңгей қар добының ұшу жылдамдығын 20% арттырады."
+      }
+    },
+    {
+      "id": "split",
+      "branch": "snowball",
+      "type": "major",
+      "x": 61,
+      "y": 154,
+      "icon": "split",
+      "maxLevel": 1,
+      "basePrice": 36,
+      "priceStep": 0,
+      "amount": 0.35,
+      "prerequisites": [
+        "velocity"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 108,
+          "y": 159
+        },
+        {
+          "x": 86,
+          "y": 159
+        },
+        {
+          "x": 86,
+          "y": 154
+        },
+        {
+          "x": 61,
+          "y": 154
+        }
+      ],
+      "title": {
+        "ru": "Раздвоение",
+        "en": "Split Shot",
+        "kk": "Қос лақтыру"
+      },
+      "description": {
+        "ru": "Добавляет боковой снежок с 35% обычного урона.",
+        "en": "Adds a side shot with 35% of normal damage.",
+        "kk": "Қалыпты залалдың 35%-ын беретін бүйір қар добын қосады."
+      }
+    },
+    {
+      "id": "pierce",
+      "branch": "snowball",
+      "type": "advanced",
+      "x": 149,
+      "y": 117,
+      "icon": "pierce",
+      "maxLevel": 1,
+      "basePrice": 23,
+      "priceStep": 0,
+      "amount": 1,
+      "prerequisites": [
+        "mass"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 151,
+          "y": 159
+        },
+        {
+          "x": 151,
+          "y": 135
+        },
+        {
+          "x": 149,
+          "y": 135
+        },
+        {
+          "x": 149,
+          "y": 117
+        }
+      ],
+      "title": {
+        "ru": "Пробивание",
+        "en": "Pierce",
+        "kk": "Тесіп өту"
+      },
+      "description": {
+        "ru": "Первый снежок проходит через ещё одного противника.",
+        "en": "The primary shot pierces one extra enemy.",
+        "kk": "Негізгі қар добы тағы бір жауды тесіп өтеді."
+      }
+    },
+    {
+      "id": "compression",
+      "branch": "snowball",
+      "type": "basic",
+      "x": 106,
+      "y": 117,
+      "icon": "compression",
+      "maxLevel": 2,
+      "basePrice": 24,
+      "priceStep": 18,
+      "amount": 0.18,
+      "prerequisites": [
+        "pierce"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 149,
+          "y": 117
+        },
+        {
+          "x": 106,
+          "y": 117
+        }
+      ],
+      "title": {
+        "ru": "Сжатие снега",
+        "en": "Compression",
+        "kk": "Қарды нығыздау"
+      },
+      "description": {
+        "ru": "+18% к дальности за ранг.",
+        "en": "+18% projectile range per rank.",
+        "kk": "Әр деңгей лақтыру қашықтығын 18% ұзартады."
+      }
+    },
+    {
+      "id": "barrage",
+      "branch": "snowball",
+      "type": "special",
+      "x": 61,
+      "y": 117,
+      "icon": "barrage",
+      "maxLevel": 1,
+      "basePrice": 45,
+      "priceStep": 0,
+      "amount": 0.24,
+      "prerequisites": [
+        "compression"
+      ],
+      "tier": 5,
+      "route": [
+        {
+          "x": 106,
+          "y": 117
+        },
+        {
+          "x": 61,
+          "y": 117
+        }
+      ],
+      "title": {
+        "ru": "Снежный залп",
+        "en": "Snow Barrage",
+        "kk": "Қар дүркіні"
+      },
+      "description": {
+        "ru": "Добавляет лёгкий снежок с 24% обычного урона.",
+        "en": "Adds a light shot with 24% of normal damage.",
+        "kk": "Қалыпты залалдың 24%-ын беретін жеңіл қар добын қосады."
+      }
+    },
+    {
+      "id": "freeze",
+      "branch": "cryo",
+      "type": "basic",
+      "x": 277,
+      "y": 159,
+      "icon": "freeze",
+      "maxLevel": 1,
+      "basePrice": 14,
+      "priceStep": 0,
+      "amount": 0.26,
+      "prerequisites": [
+        "core"
+      ],
+      "tier": 1,
+      "route": [
+        {
+          "x": 235,
+          "y": 182
+        },
+        {
+          "x": 252,
+          "y": 182
+        },
+        {
+          "x": 252,
+          "y": 159
+        },
+        {
+          "x": 277,
+          "y": 159
+        }
+      ],
+      "title": {
+        "ru": "Охлаждение",
+        "en": "Chill",
+        "kk": "Салқындату"
+      },
+      "description": {
+        "ru": "Снежки замедляют движение противников на 26% на 1,15 с. На Короле эффект слабее.",
+        "en": "Snowballs slow enemy movement by 26% for 1.15 s. The King is more resistant.",
+        "kk": "Қар добы жаулардың жүрісін 1,15 с бойы 26% баяулатады. Корольге әсері әлсіздеу."
+      }
+    },
+    {
+      "id": "duration",
+      "branch": "cryo",
+      "type": "basic",
+      "x": 319,
+      "y": 159,
+      "icon": "duration",
+      "maxLevel": 2,
+      "basePrice": 13,
+      "priceStep": 14,
+      "amount": 0.65,
+      "prerequisites": [
+        "freeze"
+      ],
+      "tier": 2,
+      "route": [
+        {
+          "x": 277,
+          "y": 159
+        },
+        {
+          "x": 319,
+          "y": 159
+        }
+      ],
+      "title": {
+        "ru": "Долгий мороз",
+        "en": "Lingering Frost",
+        "kk": "Ұзақ аяз"
+      },
+      "description": {
+        "ru": "+0,65 с к замедлению за ранг.",
+        "en": "+0.65 s to the chill per rank.",
+        "kk": "Әр деңгей баяулауды 0,65 с ұзартады."
+      }
+    },
+    {
+      "id": "ice_shard",
+      "branch": "cryo",
+      "type": "advanced",
+      "x": 362,
+      "y": 159,
+      "icon": "ice_shard",
+      "maxLevel": 1,
+      "basePrice": 24,
+      "priceStep": 0,
+      "amount": 0.15,
+      "prerequisites": [
+        "duration"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 319,
+          "y": 159
+        },
+        {
+          "x": 362,
+          "y": 159
+        }
+      ],
+      "title": {
+        "ru": "Осколок льда",
+        "en": "Ice Shard",
+        "kk": "Мұз сынығы"
+      },
+      "description": {
+        "ru": "+15% урона по уже замедленным противникам.",
+        "en": "+15% damage against already chilled enemies.",
+        "kk": "Баяулаған жауларға 15% артық залал береді."
+      }
+    },
+    {
+      "id": "ice_burst",
+      "branch": "cryo",
+      "type": "major",
+      "x": 409,
+      "y": 154,
+      "icon": "ice_burst",
+      "maxLevel": 1,
+      "basePrice": 36,
+      "priceStep": 0,
+      "amount": 0.38,
+      "prerequisites": [
+        "ice_shard"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 362,
+          "y": 159
+        },
+        {
+          "x": 384,
+          "y": 159
+        },
+        {
+          "x": 384,
+          "y": 154
+        },
+        {
+          "x": 409,
+          "y": 154
+        }
+      ],
+      "title": {
+        "ru": "Ледяной взрыв",
+        "en": "Ice Burst",
+        "kk": "Мұз жарылысы"
+      },
+      "description": {
+        "ru": "Попадание наносит соседним целям 38% урона и замедляет их.",
+        "en": "A hit chills adjacent targets and deals 38% damage to them.",
+        "kk": "Соққы көршілес нысандарды баяулатып, оларға 38% залал береді."
+      }
+    },
+    {
+      "id": "frost_field",
+      "branch": "cryo",
+      "type": "advanced",
+      "x": 321,
+      "y": 117,
+      "icon": "frost_field",
+      "maxLevel": 1,
+      "basePrice": 20,
+      "priceStep": 0,
+      "amount": 1.25,
+      "prerequisites": [
+        "duration"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 319,
+          "y": 159
+        },
+        {
+          "x": 319,
+          "y": 135
+        },
+        {
+          "x": 321,
+          "y": 135
+        },
+        {
+          "x": 321,
+          "y": 117
+        }
+      ],
+      "title": {
+        "ru": "Поле инея",
+        "en": "Frost Field",
+        "kk": "Қырау өрісі"
+      },
+      "description": {
+        "ru": "Попадание замедляет соседей в радиусе 1,25 м.",
+        "en": "A hit slows nearby enemies within 1.25 m.",
+        "kk": "Соққы 1,25 м радиустағы жауларды баяулатады."
+      }
+    },
+    {
+      "id": "deep_freeze",
+      "branch": "cryo",
+      "type": "basic",
+      "x": 364,
+      "y": 117,
+      "icon": "deep_freeze",
+      "maxLevel": 2,
+      "basePrice": 25,
+      "priceStep": 19,
+      "amount": 0.17,
+      "prerequisites": [
+        "frost_field"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 321,
+          "y": 117
+        },
+        {
+          "x": 364,
+          "y": 117
+        }
+      ],
+      "title": {
+        "ru": "Глубокий холод",
+        "en": "Deep Freeze",
+        "kk": "Қатты аяз"
+      },
+      "description": {
+        "ru": "Обычные враги теряют ещё 17% скорости за ранг.",
+        "en": "Ordinary enemies lose another 17% speed per rank.",
+        "kk": "Әр деңгей қарапайым жауларды тағы 17% баяулатады."
+      }
+    },
+    {
+      "id": "absolute_zero",
+      "branch": "cryo",
+      "type": "special",
+      "x": 409,
+      "y": 117,
+      "icon": "absolute_zero",
+      "maxLevel": 1,
+      "basePrice": 46,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "deep_freeze"
+      ],
+      "tier": 5,
+      "route": [
+        {
+          "x": 364,
+          "y": 117
+        },
+        {
+          "x": 409,
+          "y": 117
+        }
+      ],
+      "title": {
+        "ru": "Абсолютный ноль",
+        "en": "Absolute Zero",
+        "kk": "Абсолюттік нөл"
+      },
+      "description": {
+        "ru": "Обычные враги замедляются ещё на 20%, радиус инея увеличивается на 0,55 м.",
+        "en": "Ordinary enemies are slowed by another 20% and frost reaches 0.55 m farther.",
+        "kk": "Қарапайым жаулар тағы 20% баяулайды, қырау радиусы 0,55 м ұзарады."
+      }
+    },
+    {
+      "id": "mobility",
+      "branch": "mechanical",
+      "type": "basic",
+      "x": 193,
+      "y": 205,
+      "icon": "mobility",
+      "maxLevel": 2,
+      "basePrice": 13,
+      "priceStep": 14,
+      "amount": 0.12,
+      "prerequisites": [
+        "core"
+      ],
+      "tier": 1,
+      "route": [
+        {
+          "x": 235,
+          "y": 182
+        },
+        {
+          "x": 218,
+          "y": 182
+        },
+        {
+          "x": 218,
+          "y": 205
+        },
+        {
+          "x": 193,
+          "y": 205
+        }
+      ],
+      "title": {
+        "ru": "Лёгкий ход",
+        "en": "Mobility",
+        "kk": "Жеңіл жүріс"
+      },
+      "description": {
+        "ru": "+12% к скорости Orbi за ранг.",
+        "en": "+12% Orbi movement speed per rank.",
+        "kk": "Әр деңгей Orbi жүрісін 12% жылдамдатады."
+      }
+    },
+    {
+      "id": "armor",
+      "branch": "mechanical",
+      "type": "basic",
+      "x": 151,
+      "y": 205,
+      "icon": "armor",
+      "maxLevel": 2,
+      "basePrice": 17,
+      "priceStep": 16,
+      "amount": 0.12,
+      "prerequisites": [
+        "mobility"
+      ],
+      "tier": 2,
+      "route": [
+        {
+          "x": 193,
+          "y": 205
+        },
+        {
+          "x": 151,
+          "y": 205
+        }
+      ],
+      "title": {
+        "ru": "Усиленная броня",
+        "en": "Armor",
+        "kk": "Берік сауыт"
+      },
+      "description": {
+        "ru": "−12% входящего урона за ранг.",
+        "en": "−12% incoming damage per rank.",
+        "kk": "Әр деңгей кіріс залалын 12% азайтады."
+      }
+    },
+    {
+      "id": "health",
+      "branch": "mechanical",
+      "type": "advanced",
+      "x": 108,
+      "y": 205,
+      "icon": "health",
+      "maxLevel": 2,
+      "basePrice": 22,
+      "priceStep": 17,
+      "amount": 20,
+      "prerequisites": [
+        "armor"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 151,
+          "y": 205
+        },
+        {
+          "x": 108,
+          "y": 205
+        }
+      ],
+      "title": {
+        "ru": "Запас прочности",
+        "en": "Vitality",
+        "kk": "Беріктік қоры"
+      },
+      "description": {
+        "ru": "+20 к текущему и максимальному здоровью при покупке ранга.",
+        "en": "Installing a rank adds 20 current and maximum health.",
+        "kk": "Деңгей алғанда ағымдағы және шекті денсаулық 20-ға артады."
+      }
+    },
+    {
+      "id": "repair",
+      "branch": "mechanical",
+      "type": "major",
+      "x": 61,
+      "y": 210,
+      "icon": "repair",
+      "maxLevel": 2,
+      "basePrice": 26,
+      "priceStep": 14,
+      "amount": 25,
+      "prerequisites": [
+        "health"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 108,
+          "y": 205
+        },
+        {
+          "x": 86,
+          "y": 205
+        },
+        {
+          "x": 86,
+          "y": 210
+        },
+        {
+          "x": 61,
+          "y": 210
+        }
+      ],
+      "title": {
+        "ru": "Ремкомплект",
+        "en": "Repair Kit",
+        "kk": "Жөндеу жинағы"
+      },
+      "description": {
+        "ru": "Восстанавливает до 25 HP один раз. При полном здоровье заряд сохраняется до следующего нефатального попадания.",
+        "en": "Restores up to 25 HP once. At full health it triggers on the next nonlethal hit.",
+        "kk": "25 HP-ге дейін бір рет қалпына келтіреді. Денсаулық толық болса, келесі өлімсіз соққыда іске қосылады."
+      }
+    },
+    {
+      "id": "servo",
+      "branch": "mechanical",
+      "type": "advanced",
+      "x": 149,
+      "y": 247,
+      "icon": "servo",
+      "maxLevel": 2,
+      "basePrice": 19,
+      "priceStep": 16,
+      "amount": 0.16,
+      "prerequisites": [
+        "armor"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 151,
+          "y": 205
+        },
+        {
+          "x": 151,
+          "y": 229
+        },
+        {
+          "x": 149,
+          "y": 229
+        },
+        {
+          "x": 149,
+          "y": 247
+        }
+      ],
+      "title": {
+        "ru": "Быстрые сервоприводы",
+        "en": "Fast Servos",
+        "kk": "Жылдам сервожетектер"
+      },
+      "description": {
+        "ru": "Лепка снежка на 16% быстрее за ранг.",
+        "en": "Snowball preparation takes 16% less time per rank.",
+        "kk": "Әр деңгей қар добын дайындау уақытын 16% қысқартады."
+      }
+    },
+    {
+      "id": "overdrive",
+      "branch": "mechanical",
+      "type": "basic",
+      "x": 106,
+      "y": 247,
+      "icon": "overdrive",
+      "maxLevel": 2,
+      "basePrice": 25,
+      "priceStep": 18,
+      "amount": 0.17,
+      "prerequisites": [
+        "servo"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 149,
+          "y": 247
+        },
+        {
+          "x": 106,
+          "y": 247
+        }
+      ],
+      "title": {
+        "ru": "Форсаж",
+        "en": "Overdrive",
+        "kk": "Үдеткіш"
+      },
+      "description": {
+        "ru": "Фаза восстановления после броска ускоряется на 17% за ранг.",
+        "en": "Post-release recovery plays 17% faster per rank.",
+        "kk": "Әр деңгей лақтырғаннан кейін қалпына келуді 17% жеделдетеді."
+      }
+    },
+    {
+      "id": "fortress",
+      "branch": "mechanical",
+      "type": "special",
+      "x": 61,
+      "y": 247,
+      "icon": "fortress",
+      "maxLevel": 1,
+      "basePrice": 44,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "overdrive"
+      ],
+      "tier": 5,
+      "route": [
+        {
+          "x": 106,
+          "y": 247
+        },
+        {
+          "x": 61,
+          "y": 247
+        }
+      ],
+      "title": {
+        "ru": "Крепость",
+        "en": "Fortress",
+        "kk": "Қамал"
+      },
+      "description": {
+        "ru": "+0,20 с неуязвимости после попадания.",
+        "en": "+0.20 s of invulnerability after taking a hit.",
+        "kk": "Соққыдан кейінгі қорғаныс уақыты 0,20 с ұлғаяды."
+      }
+    },
+    {
+      "id": "electric",
+      "branch": "experimental",
+      "type": "basic",
+      "x": 277,
+      "y": 205,
+      "icon": "electric",
+      "maxLevel": 1,
+      "basePrice": 16,
+      "priceStep": 0,
+      "amount": 0.27,
+      "prerequisites": [
+        "core"
+      ],
+      "tier": 1,
+      "route": [
+        {
+          "x": 235,
+          "y": 182
+        },
+        {
+          "x": 252,
+          "y": 182
+        },
+        {
+          "x": 252,
+          "y": 205
+        },
+        {
+          "x": 277,
+          "y": 205
+        }
+      ],
+      "title": {
+        "ru": "Дуговой разряд",
+        "en": "Electric Arc",
+        "kk": "Электр доғасы"
+      },
+      "description": {
+        "ru": "Разряд поражает одного соседа цели на 27% урона снежка.",
+        "en": "An arc hits one enemy next to the target for 27% snowball damage.",
+        "kk": "Доға нысана жанындағы бір жауға қар добы залалының 27%-ын береді."
+      }
+    },
+    {
+      "id": "magnet",
+      "branch": "experimental",
+      "type": "basic",
+      "x": 319,
+      "y": 205,
+      "icon": "magnet",
+      "maxLevel": 1,
+      "basePrice": 16,
+      "priceStep": 0,
+      "amount": 0.35,
+      "prerequisites": [
+        "electric"
+      ],
+      "tier": 2,
+      "route": [
+        {
+          "x": 277,
+          "y": 205
+        },
+        {
+          "x": 319,
+          "y": 205
+        }
+      ],
+      "title": {
+        "ru": "Индукционный магнит",
+        "en": "Induction Magnet",
+        "kk": "Индукциялық магнит"
+      },
+      "description": {
+        "ru": "При попадании снежки притягивают врагов к точке удара. +8% жетонов за противников.",
+        "en": "Snowball impacts pull enemies towards the hit. +8% tokens from enemies.",
+        "kk": "Қар кесегі тигенде жаулар соққы орнына тартылады. Қарсыластардан +8% жетон."
+      }
+    },
+    {
+      "id": "critical",
+      "branch": "experimental",
+      "type": "advanced",
+      "x": 362,
+      "y": 205,
+      "icon": "critical",
+      "maxLevel": 2,
+      "basePrice": 22,
+      "priceStep": 17,
+      "amount": 0.11,
+      "prerequisites": [
+        "magnet"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 319,
+          "y": 205
+        },
+        {
+          "x": 362,
+          "y": 205
+        }
+      ],
+      "title": {
+        "ru": "Каменное ядро",
+        "en": "Stone core",
+        "kk": "Тас өзек"
+      },
+      "description": {
+        "ru": "+11 процентных пунктов к шансу снежка с камнем за ранг.",
+        "en": "+11 percentage points to stone-core chance per rank.",
+        "kk": "Әр деңгей тасы бар қар кесегінің ықтималдығына 11 пайыздық тармақ қосады."
+      }
+    },
+    {
+      "id": "capacitor",
+      "branch": "experimental",
+      "type": "major",
+      "x": 409,
+      "y": 210,
+      "icon": "capacitor",
+      "maxLevel": 1,
+      "basePrice": 30,
+      "priceStep": 0,
+      "amount": 0.3,
+      "prerequisites": [
+        "critical"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 362,
+          "y": 205
+        },
+        {
+          "x": 384,
+          "y": 205
+        },
+        {
+          "x": 384,
+          "y": 210
+        },
+        {
+          "x": 409,
+          "y": 210
+        }
+      ],
+      "title": {
+        "ru": "Накопитель деталей",
+        "en": "Parts Capacitor",
+        "kk": "Бөлшек жинақтағыш"
+      },
+      "description": {
+        "ru": "+30% жетонов за противников.",
+        "en": "+30% tokens from enemies.",
+        "kk": "Қарсыластардан +30% жетон."
+      }
+    },
+    {
+      "id": "conductivity",
+      "branch": "experimental",
+      "type": "advanced",
+      "x": 321,
+      "y": 247,
+      "icon": "conductivity",
+      "maxLevel": 2,
+      "basePrice": 21,
+      "priceStep": 16,
+      "amount": 1,
+      "prerequisites": [
+        "magnet"
+      ],
+      "tier": 3,
+      "route": [
+        {
+          "x": 319,
+          "y": 205
+        },
+        {
+          "x": 319,
+          "y": 229
+        },
+        {
+          "x": 321,
+          "y": 229
+        },
+        {
+          "x": 321,
+          "y": 247
+        }
+      ],
+      "title": {
+        "ru": "Проводимость",
+        "en": "Conductivity",
+        "kk": "Өткізгіштік"
+      },
+      "description": {
+        "ru": "Электрическая дуга поражает ещё одну цель за ранг.",
+        "en": "The electric arc reaches one additional target per rank.",
+        "kk": "Әр деңгей электр доғасына тағы бір нысана қосады."
+      }
+    },
+    {
+      "id": "vortex",
+      "branch": "experimental",
+      "type": "basic",
+      "x": 364,
+      "y": 247,
+      "icon": "vortex",
+      "maxLevel": 1,
+      "basePrice": 31,
+      "priceStep": 0,
+      "amount": 0.65,
+      "prerequisites": [
+        "conductivity"
+      ],
+      "tier": 4,
+      "route": [
+        {
+          "x": 321,
+          "y": 247
+        },
+        {
+          "x": 364,
+          "y": 247
+        }
+      ],
+      "title": {
+        "ru": "Магнитный вихрь",
+        "en": "Magnetic Vortex",
+        "kk": "Магнит құйыны"
+      },
+      "description": {
+        "ru": "Враги притягиваются сильнее и с большего расстояния. +16% жетонов за противников.",
+        "en": "Enemy pull is stronger and reaches farther. +16% tokens from enemies.",
+        "kk": "Жаулар күштірек әрі алыстан тартылады. Қарсыластардан +16% жетон."
+      }
+    },
+    {
+      "id": "prototype",
+      "branch": "experimental",
+      "type": "special",
+      "x": 409,
+      "y": 247,
+      "icon": "prototype",
+      "maxLevel": 1,
+      "basePrice": 46,
+      "priceStep": 0,
+      "amount": 0.18,
+      "prerequisites": [
+        "vortex"
+      ],
+      "tier": 5,
+      "route": [
+        {
+          "x": 364,
+          "y": 247
+        },
+        {
+          "x": 409,
+          "y": 247
+        }
+      ],
+      "title": {
+        "ru": "Прототип",
+        "en": "Prototype",
+        "kk": "Түпүлгі"
+      },
+      "description": {
+        "ru": "+18 п. п. к редким наградам и 12% скидки на дальнейшие улучшения.",
+        "en": "Adds 18 points to rare reward odds and grants a 12% upgrade discount.",
+        "kk": "Сирек сыйлық мүмкіндігіне 18 тармақ қосады және жетілдіруге 12% жеңілдік береді."
+      }
+    },
+    {
+      "id": "sprint_speed",
+      "branch": "mobility",
+      "type": "basic",
+      "x": 0,
+      "y": 0,
+      "icon": "sprint_speed",
+      "maxLevel": 1,
+      "basePrice": 15,
+      "priceStep": 0,
+      "amount": 0.1,
+      "prerequisites": [
+        "mobility"
+      ],
+      "tier": 1,
+      "route": [],
+      "title": {
+        "ru": "Быстрый ход",
+        "en": "Quick stride",
+        "kk": "Жылдам адым"
+      },
+      "description": {
+        "ru": "+10% к скорости бега.",
+        "en": "+10% sprint speed.",
+        "kk": "Жүгіру жылдамдығы +10%."
+      }
+    },
+    {
+      "id": "sprint_economy",
+      "branch": "mobility",
+      "type": "advanced",
+      "x": 0,
+      "y": 0,
+      "icon": "sprint_economy",
+      "maxLevel": 1,
+      "basePrice": 19,
+      "priceStep": 0,
+      "amount": 0.15,
+      "prerequisites": [
+        "sprint_speed"
+      ],
+      "tier": 2,
+      "route": [],
+      "title": {
+        "ru": "Ровный шаг",
+        "en": "Steady stride",
+        "kk": "Бірқалыпты адым"
+      },
+      "description": {
+        "ru": "Бег расходует на 15% меньше выносливости.",
+        "en": "Sprinting uses 15% less stamina.",
+        "kk": "Жүгіруге төзім 15% аз жұмсалады."
+      }
+    },
+    {
+      "id": "dash_cooldown",
+      "branch": "mobility",
+      "type": "basic",
+      "x": 0,
+      "y": 0,
+      "icon": "dash_cooldown",
+      "maxLevel": 1,
+      "basePrice": 18,
+      "priceStep": 0,
+      "amount": 0.15,
+      "prerequisites": [
+        "mobility"
+      ],
+      "tier": 1,
+      "route": [],
+      "title": {
+        "ru": "Быстрый рывок",
+        "en": "Quick reset",
+        "kk": "Жиі серпіліс"
+      },
+      "description": {
+        "ru": "Перезарядка рывка короче на 15%.",
+        "en": "Dash cooldown is 15% shorter.",
+        "kk": "Серпілістің қайта дайындалуы 15% қысқарады."
+      }
+    },
+    {
+      "id": "dash_distance",
+      "branch": "mobility",
+      "type": "advanced",
+      "x": 0,
+      "y": 0,
+      "icon": "dash_distance",
+      "maxLevel": 1,
+      "basePrice": 22,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "dash_cooldown"
+      ],
+      "tier": 2,
+      "route": [],
+      "title": {
+        "ru": "Дальний рывок",
+        "en": "Long dash",
+        "kk": "Алыс серпіліс"
+      },
+      "description": {
+        "ru": "+20% к дальности рывка.",
+        "en": "+20% dash distance.",
+        "kk": "Серпіліс қашықтығы +20%."
+      }
+    },
+    {
+      "id": "dash_economy",
+      "branch": "mobility",
+      "type": "major",
+      "x": 0,
+      "y": 0,
+      "icon": "dash_economy",
+      "maxLevel": 1,
+      "basePrice": 24,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "dash_cooldown"
+      ],
+      "tier": 2,
+      "route": [],
+      "title": {
+        "ru": "Лёгкий рывок",
+        "en": "Light dash",
+        "kk": "Жеңіл серпіліс"
+      },
+      "description": {
+        "ru": "Рывок расходует на 20% меньше выносливости.",
+        "en": "Dashing uses 20% less stamina.",
+        "kk": "Серпіліске төзім 20% аз жұмсалады."
+      }
+    },
+    {
+      "id": "stamina_capacity",
+      "branch": "stamina",
+      "type": "basic",
+      "x": 0,
+      "y": 0,
+      "icon": "stamina_capacity",
+      "maxLevel": 1,
+      "basePrice": 15,
+      "priceStep": 0,
+      "amount": 25,
+      "prerequisites": [
+        "mobility"
+      ],
+      "tier": 1,
+      "route": [],
+      "title": {
+        "ru": "Запас энергии",
+        "en": "Energy reserve",
+        "kk": "Қуат қоры"
+      },
+      "description": {
+        "ru": "+25 к максимуму выносливости.",
+        "en": "+25 maximum stamina.",
+        "kk": "Төзімнің шегі +25."
+      }
+    },
+    {
+      "id": "stamina_regen",
+      "branch": "stamina",
+      "type": "advanced",
+      "x": 0,
+      "y": 0,
+      "icon": "stamina_regen",
+      "maxLevel": 1,
+      "basePrice": 19,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "stamina_capacity"
+      ],
+      "tier": 2,
+      "route": [],
+      "title": {
+        "ru": "Восстановление",
+        "en": "Recovery",
+        "kk": "Қалпына келу"
+      },
+      "description": {
+        "ru": "Выносливость восстанавливается на 20% быстрее.",
+        "en": "Stamina recovers 20% faster.",
+        "kk": "Төзім 20% жылдам қалпына келеді."
+      }
+    },
+    {
+      "id": "stamina_delay",
+      "branch": "stamina",
+      "type": "major",
+      "x": 0,
+      "y": 0,
+      "icon": "stamina_delay",
+      "maxLevel": 1,
+      "basePrice": 24,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "stamina_regen"
+      ],
+      "tier": 3,
+      "route": [],
+      "title": {
+        "ru": "Второе дыхание",
+        "en": "Second wind",
+        "kk": "Екінші тыныс"
+      },
+      "description": {
+        "ru": "Задержка восстановления короче на 20%.",
+        "en": "Stamina recovery starts after a 20% shorter delay.",
+        "kk": "Төзімнің қалпына келу кідірісі 20% қысқарады."
+      }
+    },
+    {
+      "id": "charge_speed",
+      "branch": "snowball",
+      "type": "advanced",
+      "x": 0,
+      "y": 0,
+      "icon": "charge_speed",
+      "maxLevel": 1,
+      "basePrice": 18,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "impact"
+      ],
+      "tier": 2,
+      "route": [],
+      "title": {
+        "ru": "Быстрый заряд",
+        "en": "Quick charge",
+        "kk": "Жылдам қуаттау"
+      },
+      "description": {
+        "ru": "Сила готового снежка растёт на 20% быстрее.",
+        "en": "A packed snowball charges 20% faster.",
+        "kk": "Дайын қар кесегінің күші 20% жылдам өседі."
+      }
+    },
+    {
+      "id": "charge_power",
+      "branch": "snowball",
+      "type": "major",
+      "x": 0,
+      "y": 0,
+      "icon": "charge_power",
+      "maxLevel": 1,
+      "basePrice": 28,
+      "priceStep": 0,
+      "amount": 0.25,
+      "prerequisites": [
+        "charge_speed"
+      ],
+      "tier": 3,
+      "route": [],
+      "title": {
+        "ru": "Тяжёлый заряд",
+        "en": "Heavy charge",
+        "kk": "Ауыр заряд"
+      },
+      "description": {
+        "ru": "+0,25 к максимальному множителю заряда.",
+        "en": "+0.25 to the maximum charge multiplier.",
+        "kk": "Қуаттың шекті көбейткіші +0,25."
+      }
+    },
+    {
+      "id": "critical_power",
+      "branch": "experimental",
+      "type": "major",
+      "x": 0,
+      "y": 0,
+      "icon": "critical_power",
+      "maxLevel": 1,
+      "basePrice": 29,
+      "priceStep": 0,
+      "amount": 0.2,
+      "prerequisites": [
+        "critical"
+      ],
+      "tier": 4,
+      "route": [],
+      "title": {
+        "ru": "Тяжёлый камень",
+        "en": "Heavy stone",
+        "kk": "Ауыр тас"
+      },
+      "description": {
+        "ru": "+0,2 к множителю урона снежка с камнем.",
+        "en": "+0.2 to the damage multiplier for stone-core snowballs.",
+        "kk": "Тасы бар қар кесегінің залал көбейткіші +0,2."
+      }
+    }
+  ]
+}

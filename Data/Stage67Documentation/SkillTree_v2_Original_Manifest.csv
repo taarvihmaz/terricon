@@ -1,0 +1,144 @@
+﻿Path,Width,Height,Role,Border Left,Border Bottom,Border Right,Border Top,Export Scale
+Background/factory_background.png,1920,1080,Full screen backdrop; opaque,0,0,0,0,3
+Buttons/back_button.png,92,24,Sliced button; add TMP label,10,10,10,10,1
+Buttons/purchase_button.png,132,24,Sliced button; add TMP label,10,10,10,10,1
+Connections/coupler_activated.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/coupler_available.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/coupler_locked.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/coupler_selected_path.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/cross_activated.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/cross_available.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/cross_locked.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/cross_selected_path.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/elbow_activated.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/elbow_available.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/elbow_locked.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/elbow_selected_path.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/end_activated.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/end_available.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/end_locked.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/end_selected_path.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/straight_activated.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/straight_available.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/straight_locked.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/straight_selected_path.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/tee_activated.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/tee_available.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/tee_locked.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Connections/tee_selected_path.png,33,33,Pipe tile; centered ports,0,0,0,0,1
+Decorations/boss_king_icon.png,128,128,BossHUD replacement,0,0,0,0,2
+Decorations/boss_ornament.png,128,88,BossHUD replacement,0,0,0,0,2
+Decorations/cost_token.png,12,12,Cost glyph,0,0,0,0,1
+Decorations/frost_trim.png,80,16,Optional ornament,0,0,0,0,1
+Decorations/graph_inlay.png,420,226,Optional graph background overlay,0,0,0,0,1
+Decorations/holly.png,50,22,Optional ornament,0,0,0,0,1
+Decorations/pressure_gauge.png,42,42,Optional ornament,0,0,0,0,1
+Decorations/vent_grille.png,44,18,Optional ornament,0,0,0,0,1
+Frames/branch_plate.png,164,21,Sliced frame,10,10,10,10,1
+Frames/branch_plate_cryo.png,164,21,Sliced branch label plate,10,10,10,10,1
+Frames/branch_plate_experimental.png,164,21,Sliced branch label plate,10,10,10,10,1
+Frames/branch_plate_mechanical.png,164,21,Sliced branch label plate,10,10,10,10,1
+Frames/branch_plate_snowball.png,164,21,Sliced branch label plate,10,10,10,10,1
+Frames/detail_panel.png,159,232,Sliced frame,10,10,10,10,1
+Frames/header_frame.png,394,45,Sliced frame,10,10,10,10,1
+Frames/main_frame.png,600,258,Sliced frame,10,10,10,10,1
+Icons/absolute_zero.png,64,64,Skill glyph,0,0,0,0,2
+Icons/armor.png,64,64,Skill glyph,0,0,0,0,2
+Icons/barrage.png,64,64,Skill glyph,0,0,0,0,2
+Icons/capacitor.png,64,64,Skill glyph,0,0,0,0,2
+Icons/compression.png,64,64,Skill glyph,0,0,0,0,2
+Icons/conductivity.png,64,64,Skill glyph,0,0,0,0,2
+Icons/core.png,64,64,Core glyph,0,0,0,0,2
+Icons/critical.png,64,64,Skill glyph,0,0,0,0,2
+Icons/deep_freeze.png,64,64,Skill glyph,0,0,0,0,2
+Icons/duration.png,64,64,Skill glyph,0,0,0,0,2
+Icons/electric.png,64,64,Skill glyph,0,0,0,0,2
+Icons/fortress.png,64,64,Skill glyph,0,0,0,0,2
+Icons/freeze.png,64,64,Skill glyph,0,0,0,0,2
+Icons/frost_field.png,64,64,Skill glyph,0,0,0,0,2
+Icons/health.png,64,64,Skill glyph,0,0,0,0,2
+Icons/ice_burst.png,64,64,Skill glyph,0,0,0,0,2
+Icons/ice_shard.png,64,64,Skill glyph,0,0,0,0,2
+Icons/impact.png,64,64,Skill glyph,0,0,0,0,2
+Icons/lock.png,64,64,Locked overlay,0,0,0,0,2
+Icons/magnet.png,64,64,Skill glyph,0,0,0,0,2
+Icons/mass.png,64,64,Skill glyph,0,0,0,0,2
+Icons/mobility.png,64,64,Skill glyph,0,0,0,0,2
+Icons/overdrive.png,64,64,Skill glyph,0,0,0,0,2
+Icons/pierce.png,64,64,Skill glyph,0,0,0,0,2
+Icons/prototype.png,64,64,Skill glyph,0,0,0,0,2
+Icons/repair.png,64,64,Skill glyph,0,0,0,0,2
+Icons/servo.png,64,64,Skill glyph,0,0,0,0,2
+Icons/split.png,64,64,Skill glyph,0,0,0,0,2
+Icons/velocity.png,64,64,Skill glyph,0,0,0,0,2
+Icons/vortex.png,64,64,Skill glyph,0,0,0,0,2
+Nodes/cryo_advanced_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_advanced_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_advanced_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_advanced_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_basic_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_basic_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_basic_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_basic_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_major_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_major_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_major_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_major_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_special_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_special_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_special_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/cryo_special_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_advanced_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_advanced_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_advanced_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_advanced_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_basic_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_basic_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_basic_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_basic_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_major_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_major_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_major_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_major_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_special_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_special_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_special_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/experimental_special_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_advanced_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_advanced_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_advanced_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_advanced_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_basic_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_basic_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_basic_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_basic_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_major_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_major_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_major_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_major_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_special_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_special_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_special_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/mechanical_special_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/origin_core.png,96,96,Central starting mechanism,0,0,0,0,2
+Nodes/snowball_advanced_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_advanced_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_advanced_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_advanced_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_basic_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_basic_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_basic_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_basic_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_major_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_major_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_major_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_major_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_special_available.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_special_locked.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_special_purchased.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Nodes/snowball_special_selected.png,96,96,Node base; overlay icon and state badge,0,0,0,0,2
+Previews/concept_a_royal_clockwork.png,1672,941,ImageGen concept; presentation only,0,0,0,0,1
+Previews/concept_b_industrial_blueprint.png,1672,941,ImageGen concept; presentation only,0,0,0,0,1
+Previews/concept_c_frozen_mechanical_lab.png,1672,941,ImageGen concept; presentation only,0,0,0,0,1
+Previews/preview_skill_tree.png,1920,1080,"Presentation only, includes example copy",0,0,0,0,3
+Previews/preview_sprites.png,1280,720,Presentation only,0,0,0,0,2

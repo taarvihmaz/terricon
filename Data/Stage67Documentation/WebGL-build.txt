@@ -1,0 +1,4 @@
+WebGL: Succeeded; bytes=104681638; files=5; errors=0; warnings=4; seconds=129.0
+Assets/WinterCourt/Scenes/MainMenu.unity
+Assets/WinterCourt/Scenes/Atlas/WinterCourt.unity
+Assets/WinterCourt/Scenes/Atlas/FrozenMine.unity

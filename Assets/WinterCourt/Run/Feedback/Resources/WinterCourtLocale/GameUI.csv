@@ -1,0 +1,70 @@
+key,ru,kk,en
+menu.play,Играть,Ойнау,Play
+menu.settings,Настройки,Баптаулар,Settings
+menu.credits,Авторы,Авторлар,Credits
+menu.exit,Выход,Шығу,Exit
+menu.back,Назад,Артқа,Back
+menu.main,Главное меню,Басты мәзір,Main menu
+settings.audio,Звук,Дыбыс,Audio
+settings.graphics,Графика,Графика,Graphics
+settings.controls,Управление,Басқару,Controls
+settings.language,Язык,Тіл,Language
+settings.master_volume,Общая громкость,Жалпы дыбыс деңгейі,Master volume
+settings.music,Музыка,Музыка,Music
+settings.effects,Эффекты,Әсерлер,Effects
+settings.fullscreen,Полный экран,Толық экран,Fullscreen
+settings.resolution,Разрешение,Ажыратымдылық,Resolution
+settings.apply,Применить,Қолдану,Apply
+pause.title,Пауза,Кідіріс,Paused
+pause.resume,Продолжить,Жалғастыру,Resume
+pause.confirm,Вернуться в главное меню?,Басты мәзірге қайтасыз ба?,Return to the main menu?
+pause.confirm_yes,Да,Иә,Yes
+pause.confirm_no,Нет,Жоқ,No
+tutorial.move,Движение - {0},Қозғалу - {0},Move with {0}
+tutorial.craft,Удерживайте {0} для подготовки снежка,Қар кесегін дайындау үшін {0} түймесін ұстап тұрыңыз,Hold {0} to prepare a snowball
+tutorial.throw,Отпустите {0} для броска,Лақтыру үшін {0} түймесін босатыңыз,Release {0} to throw
+tutorial.interact,Взаимодействие - {0},Әрекеттесу - {0},Interact with {0}
+tutorial.step,Шаг {0} из {1},{0} / {1} қадам,Step {0} of {1}
+victory.title,Победа,Жеңіс,Victory
+victory.replay,Сыграть ещё,Қайта ойнау,Play again
+result.score,Очки - {0},Ұпай - {0},Score - {0}
+result.enemies,Побеждено противников - {0},Жеңілген қарсыластар - {0},Enemies defeated - {0}
+result.time,Время - {0},Уақыт - {0},Time - {0}
+defeat.title,Поражение,Жеңіліс,Defeat
+defeat.retry,Попробовать снова,Қайта көру,Retry
+boss.name,Король щелкунчиков,Шақылдақтар патшасы,Nutcracker King
+boss.warning,Приближается босс,Басты қарсылас жақындап келеді,Boss approaching
+boss.phase_two,Вторая фаза,Екінші кезең,Phase two
+loot.common,Обычный,Кәдімгі,Common
+loot.rare,Редкий,Сирек,Rare
+loot.legendary,Легендарный,Аңыздық,Legendary
+loot.open,Открыть сундук,Сандықты ашу,Open chest
+loot.obtained,Получено - {0},Алынды - {0},Obtained - {0}
+upgrade.title,Улучшения,Жетілдірулер,Upgrades
+upgrade.choose,Выберите улучшение,Жетілдіруді таңдаңыз,Choose an upgrade
+upgrade.locked,Закрыто,Құлыптаулы,Locked
+upgrade.available,Доступно,Қолжетімді,Available
+upgrade.purchased,Куплено,Сатып алынды,Purchased
+upgrade.cost,Стоимость - {0},Құны - {0},Cost - {0}
+hud.wave,Волна {0} из {1},{0} / {1} толқын,Wave {0} of {1}
+hud.objective,Цель - {0},Мақсат - {0},Objective - {0}
+hud.snowball_ready,Снежок готов,Қар кесегі дайын,Snowball ready
+hud.currency,Валюта - {0},Валюта - {0},Currency - {0}
+stat.damage,Урон,Зақым,Damage
+stat.movement_speed,Скорость движения,Қозғалу жылдамдығы,Movement speed
+stat.max_health,Максимум здоровья,Ең жоғары денсаулық,Max health
+stat.snowball_craft_speed,Скорость лепки снежков,Қар кесегін жасау жылдамдығы,Snowball craft speed
+stat.throw_speed,Скорость броска,Лақтыру жылдамдығы,Throw speed
+stat.snowball_size,Размер снежка,Қар кесегінің өлшемі,Snowball size
+stat.range,Дальность,Қашықтық,Range
+stat.critical_damage,Критический урон,Сындарлы зақым,Critical damage
+stat.piercing,Пробивание,Тесіп өту,Piercing
+stat.multishot,Мультибросок,Бірнеше қар кесегін лақтыру,Multishot
+stat.freeze,Заморозка,Мұздату,Freeze
+stat.explosion,Взрыв,Жарылыс,Explosion
+stat.electricity,Электричество,Электр,Electricity
+stat.magnetism,Магнетизм,Магнетизм,Magnetism
+stat.armor,Броня,Сауыт,Armor
+stat.health_regeneration,Восстановление здоровья,Денсаулықты қалпына келтіру,Health regeneration
+stat.luck,Удача,Сәттілік,Luck
+stat.extra_loot,Дополнительная добыча,Қосымша олжа,Extra loot

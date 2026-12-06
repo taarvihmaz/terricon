@@ -1,0 +1,17 @@
+key,en,ru,kk
+workshop.title,Upgrade Workshop,Мастерская улучшений,Жетілдіру шеберханасы
+workshop.snowball,Snowball Engineering,Снежные технологии,Қар технологиялары
+workshop.cryo,Cryogenic Technology,Криогенные технологии,Криогендік технологиялар
+workshop.mechanical,Mechanical Enhancements,Механические улучшения,Механикалық жетілдірулер
+workshop.experimental,Experimental Technology,Эксперименты,Эксперименттік технологиялар
+workshop.back,Back,Назад,Артқа
+workshop.install,Install upgrade,Установить улучшение,Жетілдіруді орнату
+workshop.effect,Effect,Эффект,Әсері
+workshop.cost,Cost,Стоимость,Құны
+workshop.available,Available,Доступно,Қолжетімді
+workshop.installed,Installed,Установлено,Орнатылды
+workshop.locked,Locked,Заблокировано,Құлыптаулы
+workshop.selected,Selected,Выбрано,Таңдалды
+skill.ice_burst.title,Ice Burst,Ледяной взрыв,Мұз жарылысы
+skill.ice_burst.description,Shatter ice on impact.,Снежок разбивает лёд при ударе.,Қар добы тигенде мұзды жарады.
+skill.ice_burst.effect,Freezes nearby enemies,Замораживает ближайших врагов,Жақындағы жауларды мұздатады

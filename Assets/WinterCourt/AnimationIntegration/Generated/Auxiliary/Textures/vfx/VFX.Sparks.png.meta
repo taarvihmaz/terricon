@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 53d882727e6b845fc94e49bc77b8f7b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5378575429252344227
+    second: VFX.Sparks_0
+  - first:
+      213: 1093209564193234399
+    second: VFX.Sparks_1
+  - first:
+      213: -380742517279618145
+    second: VFX.Sparks_2
+  - first:
+      213: -4538633773907114500
+    second: VFX.Sparks_3
+  - first:
+      213: -8713741683229251453
+    second: VFX.Sparks_4
+  - first:
+      213: -8577196575889942057
+    second: VFX.Sparks_5
+  - first:
+      213: 4611451742104211692
+    second: VFX.Sparks_6
+  - first:
+      213: -8867839551290867769
+    second: VFX.Sparks_7
+  - first:
+      213: 208290692835626977
+    second: VFX.Sparks_8
+  - first:
+      213: 6001631008186107991
+    second: VFX.Sparks_9
+  - first:
+      213: -6407885275560177952
+    second: VFX.Sparks_10
+  - first:
+      213: -790973571803365423
+    second: VFX.Sparks_11
+  - first:
+      213: 1513020498408671085
+    second: VFX.Sparks_12
+  - first:
+      213: 8038312193876853182
+    second: VFX.Sparks_13
+  - first:
+      213: -3870926768574299802
+    second: VFX.Sparks_14
+  - first:
+      213: 1129354658038676674
+    second: VFX.Sparks_15
+  - first:
+      213: 2814405259339138024
+    second: VFX.Sparks_16
+  - first:
+      213: -4190003384697138612
+    second: VFX.Sparks_17
+  - first:
+      213: -7874392353117166283
+    second: VFX.Sparks_18
+  - first:
+      213: 442191199198018260
+    second: VFX.Sparks_19
+  - first:
+      213: -1660457028626242846
+    second: VFX.Sparks_20
+  - first:
+      213: 2341016989161330747
+    second: VFX.Sparks_21
+  - first:
+      213: -6099493233135768267
+    second: VFX.Sparks_22
+  - first:
+      213: 8397335566607032794
+    second: VFX.Sparks_23
+  - first:
+      213: -3991247169438641941
+    second: VFX.Sparks_24
+  - first:
+      213: -2280570571760479589
+    second: VFX.Sparks_25
+  - first:
+      213: 7713376080693750871
+    second: VFX.Sparks_26
+  - first:
+      213: -818260700961557501
+    second: VFX.Sparks_27
+  - first:
+      213: 4758627594971578380
+    second: VFX.Sparks_28
+  - first:
+      213: -468216600162023644
+    second: VFX.Sparks_29
+  - first:
+      213: -6147443255015968845
+    second: VFX.Sparks_30
+  - first:
+      213: -444931751115916003
+    second: VFX.Sparks_31
+  - first:
+      213: 8947076845650855559
+    second: VFX.Sparks_32
+  - first:
+      213: -4248787374627655621
+    second: VFX.Sparks_33
+  - first:
+      213: -7683449020587510972
+    second: VFX.Sparks_34
+  - first:
+      213: -3255963720450155415
+    second: VFX.Sparks_35
+  - first:
+      213: -5844422211356077470
+    second: VFX.Sparks_36
+  - first:
+      213: -7473868936161268371
+    second: VFX.Sparks_37
+  - first:
+      213: -8845451825264366620
+    second: VFX.Sparks_38
+  - first:
+      213: 7045305550055194774
+    second: VFX.Sparks_39
+  - first:
+      213: 126680395810248434
+    second: VFX.Sparks_40
+  - first:
+      213: 828073662907856977
+    second: VFX.Sparks_41
+  - first:
+      213: 3600876542967074458
+    second: VFX.Sparks_42
+  - first:
+      213: -2920860331324891868
+    second: VFX.Sparks_43
+  - first:
+      213: 6314380634883852064
+    second: VFX.Sparks_44
+  - first:
+      213: 8597893159127784559
+    second: VFX.Sparks_45
+  - first:
+      213: -622954264544791184
+    second: VFX.Sparks_46
+  - first:
+      213: -735255500773157985
+    second: VFX.Sparks_47
+  - first:
+      213: 7061517519378273235
+    second: VFX.Sparks_48
+  - first:
+      213: -3639811064779806778
+    second: VFX.Sparks_49
+  - first:
+      213: 172472394794339046
+    second: VFX.Sparks_50
+  - first:
+      213: 953119458354396467
+    second: VFX.Sparks_51
+  - first:
+      213: 8675956935492272751
+    second: VFX.Sparks_52
+  - first:
+      213: -7137207423639356450
+    second: VFX.Sparks_53
+  - first:
+      213: -8933646336709621628
+    second: VFX.Sparks_54
+  - first:
+      213: -6280627162057245775
+    second: VFX.Sparks_55
+  - first:
+      213: -2870710739443878675
+    second: VFX.Sparks_56
+  - first:
+      213: 8919596369877509070
+    second: VFX.Sparks_57
+  - first:
+      213: -5222899729544466972
+    second: VFX.Sparks_58
+  - first:
+      213: 5572585107792384074
+    second: VFX.Sparks_59
+  - first:
+      213: -7741026242241417584
+    second: VFX.Sparks_60
+  - first:
+      213: 7579952860557520392
+    second: VFX.Sparks_61
+  - first:
+      213: -2159409031814993011
+    second: VFX.Sparks_62
+  - first:
+      213: 1716670639164207065
+    second: VFX.Sparks_63
+  - first:
+      213: -7607376750154032394
+    second: VFX.Sparks_64
+  - first:
+      213: 2535836584027037897
+    second: VFX.Sparks_65
+  - first:
+      213: 7749974930772843235
+    second: VFX.Sparks_66
+  - first:
+      213: -1005347561017861493
+    second: VFX.Sparks_67
+  - first:
+      213: 1749948644097336621
+    second: VFX.Sparks_68
+  - first:
+      213: -1724425041508386768
+    second: VFX.Sparks_69
+  - first:
+      213: -2720071573353058792
+    second: VFX.Sparks_70
+  - first:
+      213: -4691301150240432512
+    second: VFX.Sparks_71
+  - first:
+      213: -4572394741709023550
+    second: VFX.Sparks_72
+  - first:
+      213: -1583942237076974289
+    second: VFX.Sparks_73
+  - first:
+      213: -849457079237887863
+    second: VFX.Sparks_74
+  - first:
+      213: 3406080593520500901
+    second: VFX.Sparks_75
+  - first:
+      213: -4946079842552820417
+    second: VFX.Sparks_76
+  - first:
+      213: -7119595306602800400
+    second: VFX.Sparks_77
+  - first:
+      213: 709592815853210945
+    second: VFX.Sparks_78
+  - first:
+      213: -237490754876174847
+    second: VFX.Sparks_79
+  - first:
+      213: 2749051112243819347
+    second: VFX.Sparks_80
+  - first:
+      213: -834578909501220646
+    second: VFX.Sparks_81
+  - first:
+      213: -2705553877405107262
+    second: VFX.Sparks_82
+  - first:
+      213: -371203734531603110
+    second: VFX.Sparks_83
+  - first:
+      213: -4868682455077825430
+    second: VFX.Sparks_84
+  - first:
+      213: -8626958216163851379
+    second: VFX.Sparks_85
+  - first:
+      213: -5565481289605287247
+    second: VFX.Sparks_86
+  - first:
+      213: 1715449511292985392
+    second: VFX.Sparks_87
+  - first:
+      213: -3602705998729149567
+    second: VFX.Sparks_88
+  - first:
+      213: 1038520380768589129
+    second: VFX.Sparks_89
+  - first:
+      213: 74003451658037236
+    second: VFX.Sparks_90
+  - first:
+      213: -6381191261588954416
+    second: VFX.Sparks_91
+  - first:
+      213: 3765461321100883949
+    second: VFX.Sparks_92
+  - first:
+      213: -6240590582889845101
+    second: VFX.Sparks_93
+  - first:
+      213: 6806973037818370738
+    second: VFX.Sparks_94
+  - first:
+      213: -9087086863247431055
+    second: VFX.Sparks_95
+  - first:
+      213: -2230837934232428528
+    second: VFX.Sparks_96
+  - first:
+      213: -7281076640916677988
+    second: VFX.Sparks_97
+  - first:
+      213: 8722436352012623824
+    second: VFX.Sparks_98
+  - first:
+      213: -6220611153009249060
+    second: VFX.Sparks_99
+  - first:
+      213: -1836370382699860966
+    second: VFX.Sparks_100
+  - first:
+      213: 4469324298065185858
+    second: VFX.Sparks_101
+  - first:
+      213: -7453686060975773941
+    second: VFX.Sparks_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.Sparks_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70a7927c3183f2e2361c1aa4c99ca594
+      internalID: -1265866029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 133a2dfd93d60a88c696df6cb3770d69
+      internalID: 1945193859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b0af8167c8ab3b8dfe78273a8077d7
+      internalID: -2062933252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9697ff12616c9f29fa2a07ea77926692
+      internalID: 910119519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2c8bc6919f7622a66fb4f27bfa2cf5
+      internalID: -1709993922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0813419c2c95f1e3c1834d3e5117ad47
+      internalID: -743170661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba97745ee28889cf1ff9e8c65bf5c7a1
+      internalID: 1924739065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a41247a953b2f3f8ed4f7bace862d4
+      internalID: -1758870524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9303a08757a2888aa1e915e03c39024e
+      internalID: -166050175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727d64526737ea6001388dd71b6bce90
+      internalID: 1410777556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26492863a1253ddec9c2e2ab35c19474
+      internalID: -2092364129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Sparks_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76922dc7d5f87766d8a94a8c3f2334fb
+      internalID: 471427508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4f4ae349f63f0447596d3a0f72c65a45
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.Sparks_001: -1265866029
+      VFX.Sparks_002: 1945193859
+      VFX.Sparks_003: -2062933252
+      VFX.Sparks_004: 910119519
+      VFX.Sparks_005: -1709993922
+      VFX.Sparks_006: -743170661
+      VFX.Sparks_007: 1924739065
+      VFX.Sparks_008: -1758870524
+      VFX.Sparks_009: -166050175
+      VFX.Sparks_010: 1410777556
+      VFX.Sparks_011: -2092364129
+      VFX.Sparks_012: 471427508
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.Sparks:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

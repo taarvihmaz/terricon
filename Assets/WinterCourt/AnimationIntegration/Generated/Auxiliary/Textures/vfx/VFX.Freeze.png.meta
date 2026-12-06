@@ -1,0 +1,560 @@
+fileFormatVersion: 2
+guid: ae9c13128f7fa4cafa16f69e9cd5d5e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2161020779964892671
+    second: VFX.Freeze_0
+  - first:
+      213: 533036110115820637
+    second: VFX.Freeze_1
+  - first:
+      213: 1273370323559545772
+    second: VFX.Freeze_2
+  - first:
+      213: 4671382644418899882
+    second: VFX.Freeze_3
+  - first:
+      213: -3763201827750641632
+    second: VFX.Freeze_4
+  - first:
+      213: -3272257668735123220
+    second: VFX.Freeze_5
+  - first:
+      213: -2100742205956155113
+    second: VFX.Freeze_6
+  - first:
+      213: -420082149128982341
+    second: VFX.Freeze_7
+  - first:
+      213: -2650393321180114955
+    second: VFX.Freeze_8
+  - first:
+      213: -860772503286605422
+    second: VFX.Freeze_9
+  - first:
+      213: -2447362264412223793
+    second: VFX.Freeze_10
+  - first:
+      213: 794939443409598338
+    second: VFX.Freeze_11
+  - first:
+      213: -6830620979306923123
+    second: VFX.Freeze_12
+  - first:
+      213: -8407529719476507784
+    second: VFX.Freeze_13
+  - first:
+      213: 6148314614650941086
+    second: VFX.Freeze_14
+  - first:
+      213: 5052700728423661348
+    second: VFX.Freeze_15
+  - first:
+      213: 9176351261286014910
+    second: VFX.Freeze_16
+  - first:
+      213: -6928705335487355811
+    second: VFX.Freeze_17
+  - first:
+      213: -1974532052572892875
+    second: VFX.Freeze_18
+  - first:
+      213: -201038985792870651
+    second: VFX.Freeze_19
+  - first:
+      213: 4563279235216936675
+    second: VFX.Freeze_20
+  - first:
+      213: 6721880501392051378
+    second: VFX.Freeze_21
+  - first:
+      213: 2275661229293278054
+    second: VFX.Freeze_22
+  - first:
+      213: -6542884279196441015
+    second: VFX.Freeze_23
+  - first:
+      213: 3276185483317027831
+    second: VFX.Freeze_24
+  - first:
+      213: 6302020167708523598
+    second: VFX.Freeze_25
+  - first:
+      213: 6223027473977147053
+    second: VFX.Freeze_26
+  - first:
+      213: -9181555095045922248
+    second: VFX.Freeze_27
+  - first:
+      213: 7652357799156468710
+    second: VFX.Freeze_28
+  - first:
+      213: 3746573453700497070
+    second: VFX.Freeze_29
+  - first:
+      213: -8826495174911450579
+    second: VFX.Freeze_30
+  - first:
+      213: -757789477898500515
+    second: VFX.Freeze_31
+  - first:
+      213: 7695341567345643935
+    second: VFX.Freeze_32
+  - first:
+      213: -4680997359741539770
+    second: VFX.Freeze_33
+  - first:
+      213: -5585138715767573629
+    second: VFX.Freeze_34
+  - first:
+      213: 1922693809324262094
+    second: VFX.Freeze_35
+  - first:
+      213: 165828191914055099
+    second: VFX.Freeze_36
+  - first:
+      213: 765867613590281600
+    second: VFX.Freeze_37
+  - first:
+      213: 4116088346047777551
+    second: VFX.Freeze_38
+  - first:
+      213: -8101918336014758128
+    second: VFX.Freeze_39
+  - first:
+      213: 527638485227707191
+    second: VFX.Freeze_40
+  - first:
+      213: -2471801933909203356
+    second: VFX.Freeze_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.Freeze_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308a8e9301609eecfffaddc9d25dfe35
+      internalID: 1859817353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ba74a0cb123194a6976206e6f5a2e3
+      internalID: 609261623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cbf2f2aa5f6a9f9ac022ca01e510755
+      internalID: 1561587030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 175104596c9228837debef9a5df9d5d9
+      internalID: 191783965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85f41d4214f946e2465515327c0f5838
+      internalID: 162629194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1983f4a0c42e908f1654a2a24b0474ad
+      internalID: -588501448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 774ce72badcdcac2c58cbc2fc19e4d11
+      internalID: -2071485103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd88ee9c2b37872599853bec44847f8b
+      internalID: -1249090220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2bfc89c1d05da231a0a63474e91b7d2
+      internalID: -58498229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f67db6bb4f19c735ab967377faf91f0
+      internalID: 1138844828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12dd425498ced09b4764debf76cd2bf
+      internalID: 1621131951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.Freeze_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e636c1434f1059e2770fffe10ad7d0d7
+      internalID: -1751803895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3e2db200dfeaf444ab62bc2bd3beac4a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.Freeze_001: 1859817353
+      VFX.Freeze_002: 609261623
+      VFX.Freeze_003: 1561587030
+      VFX.Freeze_004: 191783965
+      VFX.Freeze_005: 162629194
+      VFX.Freeze_006: -588501448
+      VFX.Freeze_007: -2071485103
+      VFX.Freeze_008: -1249090220
+      VFX.Freeze_009: -58498229
+      VFX.Freeze_010: 1138844828
+      VFX.Freeze_011: 1621131951
+      VFX.Freeze_012: -1751803895
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.Freeze:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

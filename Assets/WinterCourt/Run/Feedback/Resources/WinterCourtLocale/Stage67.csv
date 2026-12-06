@@ -1,0 +1,50 @@
+key,ru,kk,en
+objective.waves,Остановите наступление роботов,Роботтардың шабуылын тоқтатыңыз,Stop the robot waves
+objective.gate,Пройдите к северным воротам и нажмите E,"Солтүстік қақпаға барып, E пернесін басыңыз",Go to the north gate and press E
+objective.boss,Победите Короля щелкунчиков,Шақылдақтар патшасын жеңіңіз,Defeat the Nutcracker King
+open_chest,E - открыть сундук,E - сандықты ашу,E - open chest
+tutorial.throw_target,Наведитесь на робота и отпустите {0},"Роботты көздеп, {0} түймесін босатыңыз",Aim at the robot and release {0}
+tutorial.kill,Уничтожьте робота снежками,Роботты қар кесектерімен жойыңыз,Defeat the robot with snowballs
+tutorial.collect,Подберите выпавшие шестерёнки,Түскен тісті доңғалақтарды жинаңыз,Collect the dropped gears
+tutorial.open_chest,Подойдите к сундуку и нажмите {0},"Сандыққа жақындап, {0} пернесін басыңыз",Approach the chest and press {0}
+tutorial.buy,Откройте мастерскую клавишей {0} и купите улучшение,"{0} пернесімен шеберхананы ашып, жетілдіру сатып алыңыз",Open the workshop with {0} and buy an upgrade
+tutorial.skip,Пропустить обучение,Оқытуды өткізіп жіберу,Skip tutorial
+controls.mouse_primary,левую кнопку мыши,тінтуірдің сол жақ,the left mouse button
+controls.aim,Прицеливание - мышь,Көздеу - тінтуір,Aim - mouse
+controls.interact,Взаимодействие - E,Әрекеттесу - E,Interact - E
+controls.upgrades,Улучшения - Tab,Жетілдірулер - Tab,Upgrades - Tab
+controls.pause,Пауза - Esc,Кідіріс - Esc,Pause - Esc
+menu.skip_tutorial,Пропустить обучение,Оқытуды өткізіп жіберу,Skip tutorial
+hud.open_skills,Tab - мастерская,Tab - шеберхана,Tab - workshop
+hud.pause,Esc - пауза,Esc - кідіріс,Esc - pause
+hud.remaining,Противников осталось - {0},Қалған қарсыластар - {0},Enemies left - {0}
+hud.charge,Лепка снежка,Қар кесегін дайындау,Snowball charge
+hud.aim,Прицеливание,Көздеу,Aim
+hud.score,Очки - {0},Ұпай - {0},Score - {0}
+hud.timer,Время - {0},Уақыт - {0},Time - {0}
+hud.gears,Шестерёнки,Тісті доңғалақтар,Gears
+hud.health,Здоровье,Денсаулық,Health
+boss.phase_one,Первая фаза,Бірінші кезең,Phase one
+result.chests,Открыто сундуков - {0},Ашылған сандықтар - {0},Chests opened - {0}
+result.upgrades,Куплено улучшений - {0},Сатып алынған жетілдірулер - {0},Upgrades purchased - {0}
+result.record,Рекорд - {0},Рекорд - {0},Best score - {0}
+loot.reward_upgrade,Получено улучшение,Жетілдіру алынды,Upgrade received
+loot.reward_currency,Шестерёнки +{0},Тісті доңғалақтар +{0},Gears +{0}
+loot.loot,Добыча,Олжа,Loot
+upgrade.install,Установить улучшение,Жетілдіруді орнату,Install upgrade
+upgrade.maxed,Максимальный уровень,Ең жоғары деңгей,Maximum level
+upgrade.more_currency,Мало шестерёнок,Тісті доңғалақтар аз,More gears needed
+upgrade.prerequisites,Требуемые улучшения,Қажетті жетілдірулер,Prerequisites
+upgrade.rank,Уровень {0} из {1},{0} / {1} деңгей,Level {0} of {1}
+upgrade.snowball,Снежные технологии,Қар технологиялары,Snowball Engineering
+upgrade.cryo,Криогенные технологии,Криогендік технологиялар,Cryogenic Technology
+upgrade.mechanical,Механические улучшения,Механикалық жетілдірулер,Mechanical Enhancements
+upgrade.experimental,Эксперименты,Эксперименттік технологиялар,Experimental Technology
+credits.art,"Графика - материалы WinterCourt, GameUI и SkillTree Redesign","Графика - WinterCourt, GameUI және SkillTree Redesign материалдары","Art - WinterCourt materials, GameUI and SkillTree Redesign"
+credits.development,Разработка - команда WinterCourt,Әзірлеу - WinterCourt тобы,Development - WinterCourt team
+credits.audio,"Звук - ORBI_GameAudio_v1.1, исходные записи CC0","Дыбыс - ORBI_GameAudio_v1.1, бастапқы жазбалар CC0","Audio - ORBI_GameAudio_v1.1, source recordings CC0"
+credits.ai,ИИ использован при разработке и создании части графики,ЖИ әзірлеуде және графиканың бір бөлігін жасауда қолданылды,AI assisted development and the creation of some artwork
+settings.quality,Качество,Сапа,Quality
+settings.low,Низкое,Төмен,Low
+settings.medium,Среднее,Орташа,Medium
+settings.high,Высокое,Жоғары,High

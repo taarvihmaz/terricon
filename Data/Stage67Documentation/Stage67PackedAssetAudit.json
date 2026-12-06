@@ -1,0 +1,14 @@
+{
+  "WebGL": {
+    "distinctImageHashes": 721,
+    "identicalSourceImageGroups": [],
+    "audioFilesInBuildReport": 66,
+    "audioPackedBuildReportBytes": 9069594
+  },
+  "Windows": {
+    "distinctImageHashes": 721,
+    "identicalSourceImageGroups": [],
+    "audioFilesInBuildReport": 66,
+    "audioPackedBuildReportBytes": 6244776
+  }
+}

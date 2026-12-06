@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: a1b5ea4c076ff4ff19b123a54c5f33af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7810606281662593025
+    second: VFX.EnemySpawn_0
+  - first:
+      213: 3814639860589257370
+    second: VFX.EnemySpawn_1
+  - first:
+      213: -8022948999192056550
+    second: VFX.EnemySpawn_2
+  - first:
+      213: 6277305498567423016
+    second: VFX.EnemySpawn_3
+  - first:
+      213: -2851410638571180394
+    second: VFX.EnemySpawn_4
+  - first:
+      213: 7390697536866633278
+    second: VFX.EnemySpawn_5
+  - first:
+      213: -8352738133921906001
+    second: VFX.EnemySpawn_6
+  - first:
+      213: -5081079725172054409
+    second: VFX.EnemySpawn_7
+  - first:
+      213: 3609163568747784074
+    second: VFX.EnemySpawn_8
+  - first:
+      213: -7572171321909270175
+    second: VFX.EnemySpawn_9
+  - first:
+      213: -683645046283925111
+    second: VFX.EnemySpawn_10
+  - first:
+      213: 3067429637616301818
+    second: VFX.EnemySpawn_11
+  - first:
+      213: 4564853144485675427
+    second: VFX.EnemySpawn_12
+  - first:
+      213: -7945966724630905835
+    second: VFX.EnemySpawn_13
+  - first:
+      213: -5118544864647750023
+    second: VFX.EnemySpawn_14
+  - first:
+      213: -6151579619797334953
+    second: VFX.EnemySpawn_15
+  - first:
+      213: 2438728759626925358
+    second: VFX.EnemySpawn_16
+  - first:
+      213: -161078052215029870
+    second: VFX.EnemySpawn_17
+  - first:
+      213: -2366753683427815656
+    second: VFX.EnemySpawn_18
+  - first:
+      213: -1539253408702730442
+    second: VFX.EnemySpawn_19
+  - first:
+      213: -3778314750045501779
+    second: VFX.EnemySpawn_20
+  - first:
+      213: -196542387610392340
+    second: VFX.EnemySpawn_21
+  - first:
+      213: -1394748902324799546
+    second: VFX.EnemySpawn_22
+  - first:
+      213: 4772684659401603424
+    second: VFX.EnemySpawn_23
+  - first:
+      213: -1839955828129938941
+    second: VFX.EnemySpawn_24
+  - first:
+      213: -2116132670182519256
+    second: VFX.EnemySpawn_25
+  - first:
+      213: -677884923977210443
+    second: VFX.EnemySpawn_26
+  - first:
+      213: 8584414847597008799
+    second: VFX.EnemySpawn_27
+  - first:
+      213: -5741041598706031821
+    second: VFX.EnemySpawn_28
+  - first:
+      213: -3197135218170582216
+    second: VFX.EnemySpawn_29
+  - first:
+      213: -7040423679316880138
+    second: VFX.EnemySpawn_30
+  - first:
+      213: -5525408620594529179
+    second: VFX.EnemySpawn_31
+  - first:
+      213: -2276650314787539528
+    second: VFX.EnemySpawn_32
+  - first:
+      213: -249110622758558924
+    second: VFX.EnemySpawn_33
+  - first:
+      213: 7976433940565540904
+    second: VFX.EnemySpawn_34
+  - first:
+      213: -8719893053206300181
+    second: VFX.EnemySpawn_35
+  - first:
+      213: -8822514038174402119
+    second: VFX.EnemySpawn_36
+  - first:
+      213: -3091628098027807224
+    second: VFX.EnemySpawn_37
+  - first:
+      213: 1945163799491160641
+    second: VFX.EnemySpawn_38
+  - first:
+      213: -1661343680518049460
+    second: VFX.EnemySpawn_39
+  - first:
+      213: -7000062149037144768
+    second: VFX.EnemySpawn_40
+  - first:
+      213: -2731744406524169825
+    second: VFX.EnemySpawn_41
+  - first:
+      213: 3977187283116979910
+    second: VFX.EnemySpawn_42
+  - first:
+      213: -5654179106899384127
+    second: VFX.EnemySpawn_43
+  - first:
+      213: -4113580091461273832
+    second: VFX.EnemySpawn_44
+  - first:
+      213: -7139891258670720190
+    second: VFX.EnemySpawn_45
+  - first:
+      213: -1500605013137657986
+    second: VFX.EnemySpawn_46
+  - first:
+      213: 8014876909349703886
+    second: VFX.EnemySpawn_47
+  - first:
+      213: -4897372721343095346
+    second: VFX.EnemySpawn_48
+  - first:
+      213: 3259463878531551803
+    second: VFX.EnemySpawn_49
+  - first:
+      213: -1633435465151388804
+    second: VFX.EnemySpawn_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce5405dacbd9b944fe8931b402ca38a
+      internalID: -1383819211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b305c6efe37198bf6ebcae35d9711b3
+      internalID: 1637026037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3beccdd4ca68de140796b9a2577821a0
+      internalID: -537712842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171b12ad776c2550304bae0923f6fac3
+      internalID: -1860115329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77221103f582a8b48cf9b80b0b33b0eb
+      internalID: -354082772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d015c9f39a091901381ab0ce11a5a7c
+      internalID: 499611738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49da29b593e53ea877a22779f242f9aa
+      internalID: -1017955911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd04df39d49d823a9bb44f694b26a67
+      internalID: -411803265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2484652bbc2cbf6ceac7ed6f28ce8c80
+      internalID: 2140872405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5d7a592b8decc95ea7003333ff5535
+      internalID: -2015624225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28b9865b541ffc1eb7d483572ba0bdf4
+      internalID: -1758138054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.EnemySpawn_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e21c05d5929af7605e034206c1d0027
+      internalID: 1002097716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3055c603c77474a19948f17c74885cf5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.EnemySpawn_001: -1383819211
+      VFX.EnemySpawn_002: 1637026037
+      VFX.EnemySpawn_003: -537712842
+      VFX.EnemySpawn_004: -1860115329
+      VFX.EnemySpawn_005: -354082772
+      VFX.EnemySpawn_006: 499611738
+      VFX.EnemySpawn_007: -1017955911
+      VFX.EnemySpawn_008: -411803265
+      VFX.EnemySpawn_009: 2140872405
+      VFX.EnemySpawn_010: -2015624225
+      VFX.EnemySpawn_011: -1758138054
+      VFX.EnemySpawn_012: 1002097716
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.EnemySpawn:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

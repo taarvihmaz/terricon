@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a0630a62f015acda24a408cc27e4472, type: 3}
+  m_Name: UpgradeVisuals
+  m_EditorClassIdentifier: 
+  freeze: {fileID: 5579824501568972303, guid: eaccc440d528545a19ca4a36143ace24, type: 3}
+  explosion: {fileID: 1262576846124542715, guid: 9b608797e74614f459e1a9b86ecb5c81, type: 3}
+  arc: {fileID: 3529062487715094436, guid: 476a203a653d646b892cf87ad75577d1, type: 3}
+  sparks: {fileID: 349163522393972966, guid: 0dcf17e13e49042c8909a71fe51ce669, type: 3}
+  iceShot: {fileID: 21300000, guid: 9b6d5cde983574f3ea990df01945cabc, type: 3}
+  explosiveShot: {fileID: 21300000, guid: 44c0093f50edf4b9db2cd7446dacaee6, type: 3}
+  arcShot: {fileID: 21300000, guid: 8332543e3546542b1a8512e90bf15118, type: 3}
+  magneticShot: {fileID: 21300000, guid: 9608f3423d3fd45e182bcd001f0c7e70, type: 3}
+  heavyShot: {fileID: 21300000, guid: 1c657868676d5403a9f191a742ebd36d, type: 3}

@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6087330534586559028
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2493724367542024970, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_Name
+      value: ShooterProjectile
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7696104381102920856, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2493724367542024970, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5951404810873979577}
+  m_SourcePrefab: {fileID: 100100000, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+--- !u!212 &38224884065998720 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6124129730019868084, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+  m_PrefabInstance: {fileID: 6087330534586559028}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8566400400699707710 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2493724367542024970, guid: 34e289d9cf5ae48edb46308c7ef3a31c, type: 3}
+  m_PrefabInstance: {fileID: 6087330534586559028}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5951404810873979577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8566400400699707710}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 712ab2ad9b9d741a6a3666b8155e75bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WinterCourtCombat.SnowballProjectile
+  spriteRenderer: {fileID: 38224884065998720}
+  collisionLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  impactPrefab: {fileID: 3938227466012840386, guid: 3e8e8f001ef6844ea81d0d3a9c4192ae, type: 3}
+  robotImpactPrefab: {fileID: 0}
+  impactLifetime: 0.5
+  impactScale: 0.48
+  showTrail: 1

@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 5f537d242b97b4d12a66cb6b899c284b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5392647815643951422
+    second: VFX.ElectricArc_0
+  - first:
+      213: -3003480735605522477
+    second: VFX.ElectricArc_1
+  - first:
+      213: 3267835957497530551
+    second: VFX.ElectricArc_2
+  - first:
+      213: 5998819928592815755
+    second: VFX.ElectricArc_3
+  - first:
+      213: 1483969193173569985
+    second: VFX.ElectricArc_4
+  - first:
+      213: -2187488296882232241
+    second: VFX.ElectricArc_5
+  - first:
+      213: 4474154830359807991
+    second: VFX.ElectricArc_6
+  - first:
+      213: 9111849520310187216
+    second: VFX.ElectricArc_7
+  - first:
+      213: -3814384254620128070
+    second: VFX.ElectricArc_8
+  - first:
+      213: 1909220699752153334
+    second: VFX.ElectricArc_9
+  - first:
+      213: 5261490665715139526
+    second: VFX.ElectricArc_10
+  - first:
+      213: -3637271505457596763
+    second: VFX.ElectricArc_11
+  - first:
+      213: 4741815202529645773
+    second: VFX.ElectricArc_12
+  - first:
+      213: -5153926287554855139
+    second: VFX.ElectricArc_13
+  - first:
+      213: -7520841624417243992
+    second: VFX.ElectricArc_14
+  - first:
+      213: 7388938442663095572
+    second: VFX.ElectricArc_15
+  - first:
+      213: 3920387006985438190
+    second: VFX.ElectricArc_16
+  - first:
+      213: 3897809681571835201
+    second: VFX.ElectricArc_17
+  - first:
+      213: -7547581708704573607
+    second: VFX.ElectricArc_18
+  - first:
+      213: 3301088021726894696
+    second: VFX.ElectricArc_19
+  - first:
+      213: -430527519418245908
+    second: VFX.ElectricArc_20
+  - first:
+      213: -1850104288370006224
+    second: VFX.ElectricArc_21
+  - first:
+      213: 1367205273754444766
+    second: VFX.ElectricArc_22
+  - first:
+      213: -6307172399448355399
+    second: VFX.ElectricArc_23
+  - first:
+      213: -5446131765141793908
+    second: VFX.ElectricArc_24
+  - first:
+      213: 2685314235362390673
+    second: VFX.ElectricArc_25
+  - first:
+      213: 52014890031729393
+    second: VFX.ElectricArc_26
+  - first:
+      213: 5559880650014694099
+    second: VFX.ElectricArc_27
+  - first:
+      213: -5797621917314466081
+    second: VFX.ElectricArc_28
+  - first:
+      213: -5670762436894825045
+    second: VFX.ElectricArc_29
+  - first:
+      213: -7619830584218534954
+    second: VFX.ElectricArc_30
+  - first:
+      213: -4047648147283853161
+    second: VFX.ElectricArc_31
+  - first:
+      213: -7828543884423695198
+    second: VFX.ElectricArc_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.ElectricArc_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68fc213f0e30b9502ddbafac8068d102
+      internalID: 567990204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d83a14ba49fbcc349842e87763409f6
+      internalID: -1841516274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e2aaaa37cddfe62b2a0e18f28b7861
+      internalID: 765872292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4cec720000e0a3b16e1f90eba3c3260
+      internalID: -393040300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f4a780bb0af9b5c7fbc96e8978c3e8b
+      internalID: -1203792264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9d0497c063dfbbb10898ac46e35aedc
+      internalID: 620085484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef7ded66a4d869f6b61302779651abb
+      internalID: -815974331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc369ca2dd5fc707568d0129e2548f5
+      internalID: 402232239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4be1b3194d5b883b8089184ddacd68
+      internalID: -1844067600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dec1b14602136abf02de3a9b34feb42
+      internalID: 1791401520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a69302c2c036270d4ad9a634eea3336
+      internalID: -568917037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ElectricArc_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1cf901350ec95cd1e2f971bd17b7cb
+      internalID: 631224891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 851799dbb341a4ab8a9428ecdb3370c7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.ElectricArc_001: 567990204
+      VFX.ElectricArc_002: -1841516274
+      VFX.ElectricArc_003: 765872292
+      VFX.ElectricArc_004: -393040300
+      VFX.ElectricArc_005: -1203792264
+      VFX.ElectricArc_006: 620085484
+      VFX.ElectricArc_007: -815974331
+      VFX.ElectricArc_008: 402232239
+      VFX.ElectricArc_009: -1844067600
+      VFX.ElectricArc_010: 1791401520
+      VFX.ElectricArc_011: -568917037
+      VFX.ElectricArc_012: 631224891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.ElectricArc:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

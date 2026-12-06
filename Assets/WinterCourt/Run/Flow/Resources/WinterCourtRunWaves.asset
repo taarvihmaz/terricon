@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f05ed62d13a24f1e8e20d92d7d5aa6e2, type: 3}
+  m_Name: WinterCourtRunWaves
+  m_EditorClassIdentifier: Assembly-CSharp::WinterCourtRun.RunWaveSettings
+  infantry: {fileID: 7004960189830244561, guid: 5a996f6dcf2194497bff163bd8cfc522, type: 3}
+  shooter: {fileID: 720985332987121426, guid: 4e58adb8c9538429488529f75946e0db, type: 3}
+  guard: {fileID: 9186630392893811599, guid: 891bc91a51d424170a744cf266cb9375, type: 3}
+  snowman: {fileID: 1804463815823134666, guid: d63d7689a4fca4e08a0e2248e13dedb8, type: 3}
+  spawnEffect: {fileID: 685086500534602486, guid: c0542fd8ce9984980a2124b6cca5fb6e, type: 3}
+  waves:
+  - infantry: 3
+    shooters: 0
+    guards: 0
+    snowmen: 0
+  - infantry: 3
+    shooters: 2
+    guards: 0
+    snowmen: 0
+  - infantry: 3
+    shooters: 0
+    guards: 2
+    snowmen: 1
+  - infantry: 3
+    shooters: 2
+    guards: 1
+    snowmen: 1
+  firstWaveDelay: 2
+  betweenWaves: 5
+  spawnInterval: 0.9
+  unreachableRecoveryAfter: 17
+  victoryPresentation: 1.1
+  defeatPresentation: 1.25
+  pointsPerEnemy: 100
+  pointsPerChest: 150
+  pointsForBoss: 1000
+  pointsForClearingRun: 500

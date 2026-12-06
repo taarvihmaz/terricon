@@ -1,0 +1,53 @@
+{
+    "platform": "Unity WebGL active import, GPU readback",
+    "sheets": [
+        {
+            "name": "Nutcracker_Infantry_Walk_S",
+            "format": "DXT5Crunched",
+            "filter": "Point",
+            "width": 480,
+            "height": 480,
+            "mipLevels": 1,
+            "visiblePixels": 43927,
+            "composedPsnrDb": 24.77842903137207,
+            "meanOpacityError": 0.9063445925712585,
+            "composedP95MaxChannelError": 42
+        },
+        {
+            "name": "Nutcracker_Infantry_Death_S",
+            "format": "DXT5Crunched",
+            "filter": "Point",
+            "width": 720,
+            "height": 480,
+            "mipLevels": 1,
+            "visiblePixels": 83767,
+            "composedPsnrDb": 27.11203384399414,
+            "meanOpacityError": 1.2185466289520264,
+            "composedP95MaxChannelError": 31
+        },
+        {
+            "name": "Robot_Snowman_Attack_NE",
+            "format": "DXT5Crunched",
+            "filter": "Point",
+            "width": 720,
+            "height": 480,
+            "mipLevels": 1,
+            "visiblePixels": 81101,
+            "composedPsnrDb": 27.073408126831055,
+            "meanOpacityError": 1.1556700468063354,
+            "composedP95MaxChannelError": 32
+        },
+        {
+            "name": "Robot_Snowman_MoveAttack_N",
+            "format": "DXT5Crunched",
+            "filter": "Point",
+            "width": 720,
+            "height": 480,
+            "mipLevels": 1,
+            "visiblePixels": 74419,
+            "composedPsnrDb": 25.799535751342773,
+            "meanOpacityError": 0.780029296875,
+            "composedP95MaxChannelError": 40
+        }
+    ]
+}

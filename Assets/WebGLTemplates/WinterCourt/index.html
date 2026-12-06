@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <style>
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #0b141b; }
+    #game { position: fixed; inset: 0; }
+    #unity-canvas { display: block; width: 100%; height: 100%; outline: none; }
+    #loading { position: absolute; inset: 0; display: grid; place-content: center; gap: 12px;
+      font: 16px ui-monospace, monospace; text-align: center; color: #e6e1ce; pointer-events: none; }
+    #loading[hidden] { display: none; }
+    #progress { width: min(280px, 72vw); accent-color: #d1b76e; }
+    #status { margin: 0; max-width: 80vw; }
+  </style>
+</head>
+<body>
+  <main id="game" aria-label="{{{ PRODUCT_NAME }}}">
+    <canvas id="unity-canvas" tabindex="0" aria-label="{{{ PRODUCT_NAME }}}"></canvas>
+    <div id="loading" role="status">
+      <p id="status">{{{ PRODUCT_NAME }}}</p>
+      <progress id="progress" value="0" max="1" aria-label="Loading"></progress>
+    </div>
+  </main>
+  <script>
+    const canvas = document.getElementById("unity-canvas");
+    const loading = document.getElementById("loading");
+    const status = document.getElementById("status");
+    const progress = document.getElementById("progress");
+    const buildUrl = "Build";
+    const config = {
+      dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+      frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+      codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      matchWebGLToCanvasSize: true,
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
+    };
+    const query = new URLSearchParams(location.search);
+    const requestedSize = query.get("size");
+    if (query.has("qa") && ["1280x720", "1920x1080", "2560x1440"].includes(requestedSize)) {
+      const [width, height] = requestedSize.split("x").map(Number);
+      config.matchWebGLToCanvasSize = false;
+      canvas.width = width;
+      canvas.height = height;
+      canvas.style.width = "min(100vw, calc(100vh * 16 / 9))";
+      canvas.style.height = "min(100vh, calc(100vw * 9 / 16))";
+      document.getElementById("game").style.display = "grid";
+      document.getElementById("game").style.placeItems = "center";
+    }
+    function showError(error) {
+      status.textContent = String(error);
+      progress.hidden = true;
+    }
+    const loader = document.createElement("script");
+    loader.src = buildUrl + "/{{{ LOADER_FILENAME }}}";
+    loader.onload = () => createUnityInstance(canvas, config, value => { progress.value = value; })
+      .then(instance => {
+        loading.hidden = true;
+        canvas.focus();
+        if (query.has("qa") && typeof instance.GetMetricsInfo === "function") {
+          const metrics = document.createElement("output");
+          metrics.id = "wintercourt-qa";
+          metrics.style.cssText = "position:fixed;left:6px;bottom:6px;z-index:1;pointer-events:none;" +
+            "padding:4px 6px;background:#101821;color:#fff;font:12px monospace";
+          document.body.append(metrics);
+          setInterval(() => {
+            const sample = instance.GetMetricsInfo();
+            const average = Number(sample.movingAverageFps || sample.fps || 0).toFixed(1);
+            metrics.value = `QA · FPS ${average} · canvas ${canvas.width}×${canvas.height} · viewport ${window.innerWidth}×${window.innerHeight}`;
+          }, 1000);
+        }
+      })
+      .catch(showError);
+    loader.onerror = () => showError("WinterCourt · Loading failed");
+    document.body.append(loader);
+  </script>
+</body>
+</html>

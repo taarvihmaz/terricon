@@ -1,0 +1,629 @@
+fileFormatVersion: 2
+guid: 0990a2072a01d471ca48f0b537f355f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2093713076856500416
+    second: VFX.SnowScatter_0
+  - first:
+      213: 5161190544057666220
+    second: VFX.SnowScatter_1
+  - first:
+      213: 8147698635026975710
+    second: VFX.SnowScatter_2
+  - first:
+      213: -6436158943953039126
+    second: VFX.SnowScatter_3
+  - first:
+      213: -379695293764044781
+    second: VFX.SnowScatter_4
+  - first:
+      213: -7705821805117422179
+    second: VFX.SnowScatter_5
+  - first:
+      213: 3254246849949294245
+    second: VFX.SnowScatter_6
+  - first:
+      213: -1813629830113515314
+    second: VFX.SnowScatter_7
+  - first:
+      213: 935313796893854630
+    second: VFX.SnowScatter_8
+  - first:
+      213: -494267423569552687
+    second: VFX.SnowScatter_9
+  - first:
+      213: -9033900433802128818
+    second: VFX.SnowScatter_10
+  - first:
+      213: 947813915978991872
+    second: VFX.SnowScatter_11
+  - first:
+      213: 3413155896955378336
+    second: VFX.SnowScatter_12
+  - first:
+      213: -3453617676726067367
+    second: VFX.SnowScatter_13
+  - first:
+      213: -816239443125453815
+    second: VFX.SnowScatter_14
+  - first:
+      213: 4973165945401392120
+    second: VFX.SnowScatter_15
+  - first:
+      213: 7553964453327360100
+    second: VFX.SnowScatter_16
+  - first:
+      213: 7308607862225230821
+    second: VFX.SnowScatter_17
+  - first:
+      213: 7464150059356341053
+    second: VFX.SnowScatter_18
+  - first:
+      213: -3517765754647375891
+    second: VFX.SnowScatter_19
+  - first:
+      213: 5870030155588869286
+    second: VFX.SnowScatter_20
+  - first:
+      213: -6853859085829944382
+    second: VFX.SnowScatter_21
+  - first:
+      213: -1312450217952888543
+    second: VFX.SnowScatter_22
+  - first:
+      213: -3022372153992970058
+    second: VFX.SnowScatter_23
+  - first:
+      213: -5489373479975483544
+    second: VFX.SnowScatter_24
+  - first:
+      213: 2442939018385678237
+    second: VFX.SnowScatter_25
+  - first:
+      213: 252884103749803123
+    second: VFX.SnowScatter_26
+  - first:
+      213: -104060383917909804
+    second: VFX.SnowScatter_27
+  - first:
+      213: -210737100704035565
+    second: VFX.SnowScatter_28
+  - first:
+      213: 3405290136063636943
+    second: VFX.SnowScatter_29
+  - first:
+      213: 1314797463213612192
+    second: VFX.SnowScatter_30
+  - first:
+      213: -6539425234035367624
+    second: VFX.SnowScatter_31
+  - first:
+      213: 5762976444967456156
+    second: VFX.SnowScatter_32
+  - first:
+      213: -8929552936581164212
+    second: VFX.SnowScatter_33
+  - first:
+      213: -7475427691724232218
+    second: VFX.SnowScatter_34
+  - first:
+      213: -6221475786010142322
+    second: VFX.SnowScatter_35
+  - first:
+      213: -9212072771324303827
+    second: VFX.SnowScatter_36
+  - first:
+      213: -6966716819482748297
+    second: VFX.SnowScatter_37
+  - first:
+      213: -8265519403949299601
+    second: VFX.SnowScatter_38
+  - first:
+      213: -7888347885041177446
+    second: VFX.SnowScatter_39
+  - first:
+      213: 2786438312600026931
+    second: VFX.SnowScatter_40
+  - first:
+      213: -63434757641812228
+    second: VFX.SnowScatter_41
+  - first:
+      213: -1180765598015563720
+    second: VFX.SnowScatter_42
+  - first:
+      213: -5485415623849272191
+    second: VFX.SnowScatter_43
+  - first:
+      213: -4725739370699904317
+    second: VFX.SnowScatter_44
+  - first:
+      213: 1159897743443523794
+    second: VFX.SnowScatter_45
+  - first:
+      213: -6129132279066668297
+    second: VFX.SnowScatter_46
+  - first:
+      213: -2689124883544934149
+    second: VFX.SnowScatter_47
+  - first:
+      213: 7340077890495141383
+    second: VFX.SnowScatter_48
+  - first:
+      213: -2031449279881328929
+    second: VFX.SnowScatter_49
+  - first:
+      213: -8172076365530457722
+    second: VFX.SnowScatter_50
+  - first:
+      213: -1283049257618602107
+    second: VFX.SnowScatter_51
+  - first:
+      213: -7962379158265620092
+    second: VFX.SnowScatter_52
+  - first:
+      213: 2977815536209803654
+    second: VFX.SnowScatter_53
+  - first:
+      213: -8534214387873605771
+    second: VFX.SnowScatter_54
+  - first:
+      213: -4258723603847431576
+    second: VFX.SnowScatter_55
+  - first:
+      213: 6325038279143911316
+    second: VFX.SnowScatter_56
+  - first:
+      213: -770415497123579526
+    second: VFX.SnowScatter_57
+  - first:
+      213: 7416044997718810736
+    second: VFX.SnowScatter_58
+  - first:
+      213: -2834801685618394155
+    second: VFX.SnowScatter_59
+  - first:
+      213: -2925067155564443419
+    second: VFX.SnowScatter_60
+  - first:
+      213: 5668412100548096288
+    second: VFX.SnowScatter_61
+  - first:
+      213: 7602782094036472591
+    second: VFX.SnowScatter_62
+  - first:
+      213: -553556361589001852
+    second: VFX.SnowScatter_63
+  - first:
+      213: 8322233312343715328
+    second: VFX.SnowScatter_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.SnowScatter_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bef8077db6ace730c542ca38ab76a5
+      internalID: 1315491636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1915e39b16385c3d7cbc415890c1db2a
+      internalID: -40611258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa80eb524bb4c5c329782063670625c9
+      internalID: -430790573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9407792249e480ce07d9efd5ddb067a0
+      internalID: -1004836764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 421d2581bee98e47ecf6becf65636130
+      internalID: -1892734065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 526c74b6e48c48bb895a4b46098a8cab
+      internalID: 593116207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee28d78934f1d658abfb102712780aba
+      internalID: -385287474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b56aee47212e08668e1e4ad8db2e76f
+      internalID: -2097300143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d165923c8ccbd81047d5749bc35d9a1
+      internalID: 397438456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6b4415955740849c33efb5cbdb0d6a
+      internalID: 781169799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b38491608cd9988ca136b6ea08df99a7
+      internalID: 438657949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowScatter_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81db4462ec08ba677d248146731704b
+      internalID: 669142958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 14f879e3b17c44aa98521f48944e98cb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.SnowScatter_001: 1315491636
+      VFX.SnowScatter_002: -40611258
+      VFX.SnowScatter_003: -430790573
+      VFX.SnowScatter_004: -1004836764
+      VFX.SnowScatter_005: -1892734065
+      VFX.SnowScatter_006: 593116207
+      VFX.SnowScatter_007: -385287474
+      VFX.SnowScatter_008: -2097300143
+      VFX.SnowScatter_009: 397438456
+      VFX.SnowScatter_010: 781169799
+      VFX.SnowScatter_011: 438657949
+      VFX.SnowScatter_012: 669142958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.SnowScatter:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

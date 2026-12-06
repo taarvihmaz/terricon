@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be2d9c5a30e64498db03027dd929407e, type: 3}
+  m_Name: KingIceProjectile
+  m_EditorClassIdentifier: Assembly-CSharp::WinterCourtCombat.SnowballSettings
+  damage: 15
+  flightSpeed: 10
+  projectileScale: 1.05
+  preparationDuration: 0.5
+  minimumThrowInterval: 0.18
+  maximumDistance: 12
+  maximumLifetime: 1.4
+  collisionRadius: 0.2
+  splashRadius: 0
+  projectileCount: 1
+  spreadDegrees: 8
+  pierceCount: 0
+  criticalChance: 0
+  criticalMultiplier: 1.5
+  additionalImpactPrefab: {fileID: 0}

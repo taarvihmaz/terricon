@@ -1,0 +1,617 @@
+fileFormatVersion: 2
+guid: 471b184fa88b742c18a5a4fa69514452
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1155593029845572460
+    second: VFX.ChestOpen_0
+  - first:
+      213: -77613813975586412
+    second: VFX.ChestOpen_1
+  - first:
+      213: -2076137332475508609
+    second: VFX.ChestOpen_2
+  - first:
+      213: 5460160250484195951
+    second: VFX.ChestOpen_3
+  - first:
+      213: -2945118656219649937
+    second: VFX.ChestOpen_4
+  - first:
+      213: 1148044944466868788
+    second: VFX.ChestOpen_5
+  - first:
+      213: -5915203341831517221
+    second: VFX.ChestOpen_6
+  - first:
+      213: 6000468794364424043
+    second: VFX.ChestOpen_7
+  - first:
+      213: 5737526148151193511
+    second: VFX.ChestOpen_8
+  - first:
+      213: 1358973153781774899
+    second: VFX.ChestOpen_9
+  - first:
+      213: 2679835548206762660
+    second: VFX.ChestOpen_10
+  - first:
+      213: -2915482211545645903
+    second: VFX.ChestOpen_11
+  - first:
+      213: -7857276934320046447
+    second: VFX.ChestOpen_12
+  - first:
+      213: 5067557069378912195
+    second: VFX.ChestOpen_13
+  - first:
+      213: -8178063192681333731
+    second: VFX.ChestOpen_14
+  - first:
+      213: 3688668928448347547
+    second: VFX.ChestOpen_15
+  - first:
+      213: 6934765147031415436
+    second: VFX.ChestOpen_16
+  - first:
+      213: 8179327173262796838
+    second: VFX.ChestOpen_17
+  - first:
+      213: 8598920363876020406
+    second: VFX.ChestOpen_18
+  - first:
+      213: 3660798427435692129
+    second: VFX.ChestOpen_19
+  - first:
+      213: 6540050853278362501
+    second: VFX.ChestOpen_20
+  - first:
+      213: -8551304518012465916
+    second: VFX.ChestOpen_21
+  - first:
+      213: 3247019951148385935
+    second: VFX.ChestOpen_22
+  - first:
+      213: 2955863875457566197
+    second: VFX.ChestOpen_23
+  - first:
+      213: -4142122327333080650
+    second: VFX.ChestOpen_24
+  - first:
+      213: 5209491693667299660
+    second: VFX.ChestOpen_25
+  - first:
+      213: -2654733207721531652
+    second: VFX.ChestOpen_26
+  - first:
+      213: 3976789731855385073
+    second: VFX.ChestOpen_27
+  - first:
+      213: 2370440479069440923
+    second: VFX.ChestOpen_28
+  - first:
+      213: 9154200739838276523
+    second: VFX.ChestOpen_29
+  - first:
+      213: -4741809957209456029
+    second: VFX.ChestOpen_30
+  - first:
+      213: -3591609135068349612
+    second: VFX.ChestOpen_31
+  - first:
+      213: 7636963319133696497
+    second: VFX.ChestOpen_32
+  - first:
+      213: 5589188003861065480
+    second: VFX.ChestOpen_33
+  - first:
+      213: -1510701997922184449
+    second: VFX.ChestOpen_34
+  - first:
+      213: 3904806318679684936
+    second: VFX.ChestOpen_35
+  - first:
+      213: -4099432870621169002
+    second: VFX.ChestOpen_36
+  - first:
+      213: -8966279413209777905
+    second: VFX.ChestOpen_37
+  - first:
+      213: -4891771165673720743
+    second: VFX.ChestOpen_38
+  - first:
+      213: 2735802530945832838
+    second: VFX.ChestOpen_39
+  - first:
+      213: 215122731199391439
+    second: VFX.ChestOpen_40
+  - first:
+      213: -5601787000800771657
+    second: VFX.ChestOpen_41
+  - first:
+      213: 6069805251018395372
+    second: VFX.ChestOpen_42
+  - first:
+      213: 2048576722199872594
+    second: VFX.ChestOpen_43
+  - first:
+      213: -9150630266249946515
+    second: VFX.ChestOpen_44
+  - first:
+      213: -8057759809576625511
+    second: VFX.ChestOpen_45
+  - first:
+      213: -3734595644774559922
+    second: VFX.ChestOpen_46
+  - first:
+      213: 109792588792860451
+    second: VFX.ChestOpen_47
+  - first:
+      213: -2494469194910247702
+    second: VFX.ChestOpen_48
+  - first:
+      213: -3278585226914745994
+    second: VFX.ChestOpen_49
+  - first:
+      213: -2722142285245813494
+    second: VFX.ChestOpen_50
+  - first:
+      213: -1593777262736337222
+    second: VFX.ChestOpen_51
+  - first:
+      213: 2385322680308554224
+    second: VFX.ChestOpen_52
+  - first:
+      213: -6498460484964851804
+    second: VFX.ChestOpen_53
+  - first:
+      213: -1597269003690324981
+    second: VFX.ChestOpen_54
+  - first:
+      213: 6249343660793431264
+    second: VFX.ChestOpen_55
+  - first:
+      213: -2618293965995266579
+    second: VFX.ChestOpen_56
+  - first:
+      213: 6852159847463187088
+    second: VFX.ChestOpen_57
+  - first:
+      213: -4913940918650160133
+    second: VFX.ChestOpen_58
+  - first:
+      213: -6377822670903851282
+    second: VFX.ChestOpen_59
+  - first:
+      213: 7421134116983415033
+    second: VFX.ChestOpen_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.ChestOpen_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3172e27a6ee1446d2fe9879018158564
+      internalID: -1754207902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 748cf1ef8a23967f4283471424670ab9
+      internalID: 944620757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9740e1b896fad80a45cf428c94d68606
+      internalID: -1249910495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c618096a3dd7c68bdde26b35c3c65f1
+      internalID: -1884997360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f56fd5f0719a05cc5ad24a09eb65d4
+      internalID: 605372987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49171189655c4651c4c5f4e82e86b540
+      internalID: -1141442484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79ea7c0995bf878e9f3dd415324a7dd
+      internalID: -1246702776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3e48b60e6f258aa333a0bdc88b232e
+      internalID: -1028658483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fffa3dbe3d5196a008a08d98d3424cc
+      internalID: 303514531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d80c5acb797d5642683f944e649f239
+      internalID: 1228240050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aaa7264aca2e0225155ccc1679f17ce
+      internalID: -1137398853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.ChestOpen_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6557cced14c779a9accd025f5997a8e
+      internalID: -382625770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d914f9f26a22540198f10d8e42bafccd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.ChestOpen_001: -1754207902
+      VFX.ChestOpen_002: 944620757
+      VFX.ChestOpen_003: -1249910495
+      VFX.ChestOpen_004: -1884997360
+      VFX.ChestOpen_005: 605372987
+      VFX.ChestOpen_006: -1141442484
+      VFX.ChestOpen_007: -1246702776
+      VFX.ChestOpen_008: -1028658483
+      VFX.ChestOpen_009: 303514531
+      VFX.ChestOpen_010: 1228240050
+      VFX.ChestOpen_011: -1137398853
+      VFX.ChestOpen_012: -382625770
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.ChestOpen:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

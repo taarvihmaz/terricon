@@ -1,0 +1,584 @@
+fileFormatVersion: 2
+guid: 5638c60a4e15b42db90ecf0c5d4797cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6642519421969963245
+    second: VFX.LootPickup_0
+  - first:
+      213: -7101439274553538943
+    second: VFX.LootPickup_1
+  - first:
+      213: 8796519646289706670
+    second: VFX.LootPickup_2
+  - first:
+      213: 2430192068039837714
+    second: VFX.LootPickup_3
+  - first:
+      213: 134436023293985534
+    second: VFX.LootPickup_4
+  - first:
+      213: 6432724491475538549
+    second: VFX.LootPickup_5
+  - first:
+      213: -9016391159266641741
+    second: VFX.LootPickup_6
+  - first:
+      213: 3378772306876740134
+    second: VFX.LootPickup_7
+  - first:
+      213: -1969084289131453486
+    second: VFX.LootPickup_8
+  - first:
+      213: 5078223873749301181
+    second: VFX.LootPickup_9
+  - first:
+      213: 4453401923068440598
+    second: VFX.LootPickup_10
+  - first:
+      213: -5983204452583792679
+    second: VFX.LootPickup_11
+  - first:
+      213: 2640129105283992113
+    second: VFX.LootPickup_12
+  - first:
+      213: -6154419968628312062
+    second: VFX.LootPickup_13
+  - first:
+      213: -8731658788162101541
+    second: VFX.LootPickup_14
+  - first:
+      213: 6824436984064609994
+    second: VFX.LootPickup_15
+  - first:
+      213: -2366689061199483426
+    second: VFX.LootPickup_16
+  - first:
+      213: 3358044924377593660
+    second: VFX.LootPickup_17
+  - first:
+      213: 6679455228600878540
+    second: VFX.LootPickup_18
+  - first:
+      213: -2264278039730244555
+    second: VFX.LootPickup_19
+  - first:
+      213: -7042326888703723468
+    second: VFX.LootPickup_20
+  - first:
+      213: 2627525144655541619
+    second: VFX.LootPickup_21
+  - first:
+      213: 6014829165004532857
+    second: VFX.LootPickup_22
+  - first:
+      213: -6817883046998531816
+    second: VFX.LootPickup_23
+  - first:
+      213: 5440232458821844529
+    second: VFX.LootPickup_24
+  - first:
+      213: 8577246080195460174
+    second: VFX.LootPickup_25
+  - first:
+      213: -2314443368060499396
+    second: VFX.LootPickup_26
+  - first:
+      213: -7565535940656101138
+    second: VFX.LootPickup_27
+  - first:
+      213: -3141814327283417522
+    second: VFX.LootPickup_28
+  - first:
+      213: -4568065553692220210
+    second: VFX.LootPickup_29
+  - first:
+      213: -1047002460034067272
+    second: VFX.LootPickup_30
+  - first:
+      213: -5716412322264415624
+    second: VFX.LootPickup_31
+  - first:
+      213: 4154359105708049540
+    second: VFX.LootPickup_32
+  - first:
+      213: 2059278325984934029
+    second: VFX.LootPickup_33
+  - first:
+      213: -7658929555999315578
+    second: VFX.LootPickup_34
+  - first:
+      213: 8752127105361972938
+    second: VFX.LootPickup_35
+  - first:
+      213: 5288087562896142805
+    second: VFX.LootPickup_36
+  - first:
+      213: -2256294049187458906
+    second: VFX.LootPickup_37
+  - first:
+      213: -6074357452792530642
+    second: VFX.LootPickup_38
+  - first:
+      213: -3830802099471900649
+    second: VFX.LootPickup_39
+  - first:
+      213: 109768751435681718
+    second: VFX.LootPickup_40
+  - first:
+      213: -2052854492101383598
+    second: VFX.LootPickup_41
+  - first:
+      213: -7162084195594677796
+    second: VFX.LootPickup_42
+  - first:
+      213: 5935185451755305357
+    second: VFX.LootPickup_43
+  - first:
+      213: -2356007688129802738
+    second: VFX.LootPickup_44
+  - first:
+      213: -6895026345692933250
+    second: VFX.LootPickup_45
+  - first:
+      213: 7723811638940924848
+    second: VFX.LootPickup_46
+  - first:
+      213: 3723052463331032752
+    second: VFX.LootPickup_47
+  - first:
+      213: 7725740032184637306
+    second: VFX.LootPickup_48
+  - first:
+      213: 7098464436929995087
+    second: VFX.LootPickup_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.LootPickup_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a8fb6eadb78eb8594658b05e130cfb7
+      internalID: 193493106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9681cceb63dc2b69b6da585f42ef5deb
+      internalID: -1825379496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca46dfdf47b960d4b34da3222370b1c
+      internalID: 611490036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e88c106bc4ed7e43d81af2ce4410ae3b
+      internalID: -1778139273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a98ee029fa4f96590c1c10e9054db1e
+      internalID: -143972023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d49104ac7ae271353cc813e5f86402b
+      internalID: 1054584896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb167552c62fece1d840f9ac63cf002f
+      internalID: 1667363007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1dac8b10c931b2565c39a8b7ee8f4c2
+      internalID: -2085013008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0237548a955671ba9fbfb3820a31d2
+      internalID: 1336029350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9708a861342b7c68195040f2a0142dd9
+      internalID: 2143997113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fda6904084d49a10f39dc84f28f3eb5
+      internalID: 689947078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.LootPickup_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f8a0d88fdff0e083289318742d233ae
+      internalID: -725586180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5ad7034a1c01487ab64f9993f622e37
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.LootPickup_001: 193493106
+      VFX.LootPickup_002: -1825379496
+      VFX.LootPickup_003: 611490036
+      VFX.LootPickup_004: -1778139273
+      VFX.LootPickup_005: -143972023
+      VFX.LootPickup_006: 1054584896
+      VFX.LootPickup_007: 1667363007
+      VFX.LootPickup_008: -2085013008
+      VFX.LootPickup_009: 1336029350
+      VFX.LootPickup_010: 2143997113
+      VFX.LootPickup_011: 689947078
+      VFX.LootPickup_012: -725586180
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.LootPickup:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

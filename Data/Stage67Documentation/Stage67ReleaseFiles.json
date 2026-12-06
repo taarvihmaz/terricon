@@ -1,0 +1,16 @@
+{
+  "Windows": {
+    "folder": "/Users/tahirmusaev/Documents/ChatGPT/\u0438\u0433\u0440\u0430 \u0445\u0430\u043a\u0430\u0442\u043e\u043d/gAM-WinterCourt-Stage6-7-Release/Windows",
+    "release_bytes": 352047146,
+    "archive": "/tmp/wintercourt-stage67/WinterCourt_Stage6-7_Windows.zip",
+    "zip_bytes": 243360355,
+    "sha256": "9ecc0a1a9d7427cb5763712ad47de55fa68295acf05e1beba022d32303fca5eb"
+  },
+  "WebGL": {
+    "folder": "/Users/tahirmusaev/Documents/ChatGPT/\u0438\u0433\u0440\u0430 \u0445\u0430\u043a\u0430\u0442\u043e\u043d/gAM-WinterCourt-Stage6-7-Release/WebGL",
+    "release_bytes": 79261825,
+    "archive": "/tmp/wintercourt-stage67/WinterCourt_Stage6-7_WebGL.zip",
+    "zip_bytes": 79262695,
+    "sha256": "ce150ba7e3bb7d2ee713f5f795406041d83f4601e61efbe4174519bc80fa41bb"
+  }
+}

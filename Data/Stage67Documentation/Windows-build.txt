@@ -1,0 +1,4 @@
+Windows: Succeeded; bytes=351991961; files=176; errors=0; warnings=4; seconds=188.5
+Assets/WinterCourt/Scenes/MainMenu.unity
+Assets/WinterCourt/Scenes/Atlas/WinterCourt.unity
+Assets/WinterCourt/Scenes/Atlas/FrozenMine.unity

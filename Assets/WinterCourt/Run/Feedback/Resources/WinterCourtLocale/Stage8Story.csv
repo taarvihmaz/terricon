@@ -1,0 +1,17 @@
+key,ru,kk,en
+cutscene.skip,Пропустить [Esc],Өткізіп жіберу [Esc],Skip [Esc]
+cutscene.intro.title,Рождественская ночь,Рождество түні,Christmas Eve
+cutscene.intro.first,В рождественскую ночь фабрика игрушек ещё работала.,Рождество түні ойыншық фабрикасы әлі жұмыс істеп тұрды.,The toy factory was still running on Christmas Eve.
+cutscene.intro.second,Внезапно центральный механизм дал сбой.,Кенеттен орталық механизм істен шықты.,Suddenly the central mechanism failed.
+cutscene.intro.third,Король щелкунчиков подчинил себе игрушки.,Шақылдақтар патшасы ойыншықтарды өзіне бағындырды.,The Nutcracker King took control of the toys.
+cutscene.intro.fourth,Ёлка погасла. Подарки разлетелись по двору.,Шырша шамдары сөніп қалды. Сыйлықтар аулаға шашылды.,The tree went dark. Gifts lay scattered in the courtyard.
+cutscene.intro.fifth,"Остался лишь один маленький робот, готовый всё исправить.",Бәрін түзетуге дайын бір ғана кішкентай робот қалды.,Only one little robot was still ready to put things right.
+cutscene.king.title,Король щелкунчиков,Шақылдақтар патшасы,The Nutcracker King
+cutscene.king.first,В Ледяной шахте Король пробуждается. Следи за его атаками и бросай снежки в паузах.,"Мұзды кеніште Патша оянады. Оның шабуылын бақылап, ара-арасында қар добын лақтыр.",The King wakes in the Frozen Mine. Watch his attacks and throw snowballs while he recovers.
+cutscene.epilogue.title,Рождество спасено,Рождество құтқарылды,Christmas is saved
+cutscene.epilogue.first,Король повержен. Игрушки больше не нападают.,Патша жеңілді. Ойыншықтар енді шабуылдамайды.,The King is defeated. The toys stop attacking.
+cutscene.epilogue.second,"Механизм снова работает, и рождественские огни зажигаются.",Механизм қайта жұмыс істеп тұр. Рождество шамдары қайта жанды.,The mechanism starts up again. The Christmas lights come back on.
+cutscene.epilogue.third,Даже самый маленький механизм способен совершить большое чудо.,Ең кішкентай механизмнің өзі үлкен ғажайып жасай алады.,Even the smallest machine can work a great miracle.
+cutscene.defeat.title,Сигнал Orbi потерян,Orbi сигналы жоғалды,Orbi signal lost
+cutscene.defeat.first,Фабрика всё ещё под властью Короля.,Фабрика әлі де Патшаның билігінде.,The factory is still under the King's control.
+result.story_time,Активно {0}  ·  С кат-сценами {1},Ойын уақыты {0}  ·  Көріністермен {1},Active {0}  ·  With cutscenes {1}

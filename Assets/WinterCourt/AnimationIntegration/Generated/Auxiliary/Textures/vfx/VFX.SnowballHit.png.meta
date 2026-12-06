@@ -1,0 +1,632 @@
+fileFormatVersion: 2
+guid: 4b3a8ca9138074a019cf0d0dc0e81b37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8865736517713236380
+    second: VFX.SnowballHit_0
+  - first:
+      213: 1649163266705717155
+    second: VFX.SnowballHit_1
+  - first:
+      213: -6485249636297903990
+    second: VFX.SnowballHit_2
+  - first:
+      213: 5882119109159228256
+    second: VFX.SnowballHit_3
+  - first:
+      213: 2358189414139045354
+    second: VFX.SnowballHit_4
+  - first:
+      213: 7992398632836377864
+    second: VFX.SnowballHit_5
+  - first:
+      213: 4852529301111195979
+    second: VFX.SnowballHit_6
+  - first:
+      213: -5702762849958659611
+    second: VFX.SnowballHit_7
+  - first:
+      213: 6855338711531570871
+    second: VFX.SnowballHit_8
+  - first:
+      213: 8931610663438500313
+    second: VFX.SnowballHit_9
+  - first:
+      213: 1962229230255033663
+    second: VFX.SnowballHit_10
+  - first:
+      213: -8371515240071500878
+    second: VFX.SnowballHit_11
+  - first:
+      213: 4224861129738090485
+    second: VFX.SnowballHit_12
+  - first:
+      213: -2909486218497221109
+    second: VFX.SnowballHit_13
+  - first:
+      213: 3219426594382232250
+    second: VFX.SnowballHit_14
+  - first:
+      213: -944945536680079364
+    second: VFX.SnowballHit_15
+  - first:
+      213: -9116314112161481680
+    second: VFX.SnowballHit_16
+  - first:
+      213: 4546295564615656176
+    second: VFX.SnowballHit_17
+  - first:
+      213: -3784591506221628880
+    second: VFX.SnowballHit_18
+  - first:
+      213: -626732896361906298
+    second: VFX.SnowballHit_19
+  - first:
+      213: 5586615400175162790
+    second: VFX.SnowballHit_20
+  - first:
+      213: 5153858505083823884
+    second: VFX.SnowballHit_21
+  - first:
+      213: -3475344750948027449
+    second: VFX.SnowballHit_22
+  - first:
+      213: -289242944308106146
+    second: VFX.SnowballHit_23
+  - first:
+      213: 6203451223382284174
+    second: VFX.SnowballHit_24
+  - first:
+      213: 145700416805593445
+    second: VFX.SnowballHit_25
+  - first:
+      213: 3369832068434876694
+    second: VFX.SnowballHit_26
+  - first:
+      213: -5351619554681184696
+    second: VFX.SnowballHit_27
+  - first:
+      213: 4054057425914509460
+    second: VFX.SnowballHit_28
+  - first:
+      213: 3639959361845688577
+    second: VFX.SnowballHit_29
+  - first:
+      213: 7069421786848300193
+    second: VFX.SnowballHit_30
+  - first:
+      213: 801203556497976064
+    second: VFX.SnowballHit_31
+  - first:
+      213: 2166509784098535647
+    second: VFX.SnowballHit_32
+  - first:
+      213: 478632033438755412
+    second: VFX.SnowballHit_33
+  - first:
+      213: -4344301919992395867
+    second: VFX.SnowballHit_34
+  - first:
+      213: -1450630041458599967
+    second: VFX.SnowballHit_35
+  - first:
+      213: 3298605730292059872
+    second: VFX.SnowballHit_36
+  - first:
+      213: -8608901407431757620
+    second: VFX.SnowballHit_37
+  - first:
+      213: -1896598162856180776
+    second: VFX.SnowballHit_38
+  - first:
+      213: -2482944113637098695
+    second: VFX.SnowballHit_39
+  - first:
+      213: 7706199916284075145
+    second: VFX.SnowballHit_40
+  - first:
+      213: 2259842213044583481
+    second: VFX.SnowballHit_41
+  - first:
+      213: -7248332441583224265
+    second: VFX.SnowballHit_42
+  - first:
+      213: 3889694141823219296
+    second: VFX.SnowballHit_43
+  - first:
+      213: -5726494231407045440
+    second: VFX.SnowballHit_44
+  - first:
+      213: 1961345507134408275
+    second: VFX.SnowballHit_45
+  - first:
+      213: -864158237258353037
+    second: VFX.SnowballHit_46
+  - first:
+      213: 1985008323871527006
+    second: VFX.SnowballHit_47
+  - first:
+      213: -4056438138704380087
+    second: VFX.SnowballHit_48
+  - first:
+      213: -3260495173923394609
+    second: VFX.SnowballHit_49
+  - first:
+      213: 1267696237402654843
+    second: VFX.SnowballHit_50
+  - first:
+      213: 2596561860998052268
+    second: VFX.SnowballHit_51
+  - first:
+      213: -8377511597727715096
+    second: VFX.SnowballHit_52
+  - first:
+      213: 7382356480932835619
+    second: VFX.SnowballHit_53
+  - first:
+      213: 7824515189846991725
+    second: VFX.SnowballHit_54
+  - first:
+      213: 1869464553160637519
+    second: VFX.SnowballHit_55
+  - first:
+      213: 5789256238505639661
+    second: VFX.SnowballHit_56
+  - first:
+      213: 6508069458849301020
+    second: VFX.SnowballHit_57
+  - first:
+      213: 5282714879657929109
+    second: VFX.SnowballHit_58
+  - first:
+      213: 3101666508245713664
+    second: VFX.SnowballHit_59
+  - first:
+      213: 7607133556797577759
+    second: VFX.SnowballHit_60
+  - first:
+      213: 4334185176113730295
+    second: VFX.SnowballHit_61
+  - first:
+      213: 5859888965748660255
+    second: VFX.SnowballHit_62
+  - first:
+      213: -6805652063607876666
+    second: VFX.SnowballHit_63
+  - first:
+      213: 8280667174507896796
+    second: VFX.SnowballHit_64
+  - first:
+      213: -337471181432785054
+    second: VFX.SnowballHit_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.SnowballHit_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 531fdac8fe8235bd97a66f6ba135de39
+      internalID: 1808733609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e60becd151ee3e9d21849c01190ac8
+      internalID: 469435322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f0968b068b58b06982bb41eadb373f5
+      internalID: 498197548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d647890cddbee1179afca5014c7bf0db
+      internalID: 1060714957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f55c4450e3fecb5fb263b3f53a41de22
+      internalID: -38179303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8008a24d044ecab01593f43e9a3b77d
+      internalID: 787127708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e665fbb4d4bd423ad4020367a3f3868
+      internalID: -1176522804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd02a265982a815e1122bf2e8a208781
+      internalID: -627814203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e8d7d32a5de3cd592cc875373d0ec8
+      internalID: -740865292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b58b42ccfb77a2c559857bf02a52601
+      internalID: -1090026269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4459f2ba1b93aaf37f5af190bc1796ef
+      internalID: -1779777995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.SnowballHit_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 793b066616010c8a1c913cdf08217ba3
+      internalID: 260468775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bc77bf2f61add4ac58b1ca6517bc763d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.SnowballHit_001: 1808733609
+      VFX.SnowballHit_002: 469435322
+      VFX.SnowballHit_003: 498197548
+      VFX.SnowballHit_004: 1060714957
+      VFX.SnowballHit_005: -38179303
+      VFX.SnowballHit_006: 787127708
+      VFX.SnowballHit_007: -1176522804
+      VFX.SnowballHit_008: -627814203
+      VFX.SnowballHit_009: -740865292
+      VFX.SnowballHit_010: -1090026269
+      VFX.SnowballHit_011: -1779777995
+      VFX.SnowballHit_012: 260468775
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.SnowballHit:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 

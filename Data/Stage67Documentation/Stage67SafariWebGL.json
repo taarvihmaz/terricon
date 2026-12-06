@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "browser": "Safari on macOS 26.6.2",
+  "hardware": "Apple M4, 10 logical cores, 16 GB RAM",
+  "player": "Unity 6000.6.12f1, release Brotli files over HTTP on localhost",
+  "method": "A moving-mean FPS observation exposed by Unity GetMetricsInfo, during manual movement and incoming damage in wave 1 with three active infantry enemies. Each resolution uses a separate reload. These observations are not a benchmark of the last wave or the full boss encounter.",
+  "viewportCssPixels": [1470, 759],
+  "waveOne": [
+    {"canvasPixels": [1280, 720], "observedFps": 57.4, "gameplayTimeSeconds": 9},
+    {"canvasPixels": [1920, 1080], "observedFps": 57.7, "gameplayTimeSeconds": 9},
+    {"canvasPixels": [2560, 1440], "observedFps": 55.8, "gameplayTimeSeconds": 8}
+  ],
+  "resizeInMenu": [
+    {"action": "Opened native Safari sidebar", "viewportCssPixels": [1214, 759], "canvasPixels": [2428, 1518], "observedFps": 47.1},
+    {"action": "Closed native Safari sidebar", "viewportCssPixels": [1470, 759], "canvasPixels": [2940, 1518], "observedFps": 50.8}
+  ]
+}

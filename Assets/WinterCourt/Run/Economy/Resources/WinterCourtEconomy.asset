@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3b60111bd4d76f0af83bc22b35be1cd, type: 3}
+  m_Name: WinterCourtEconomy
+  m_EditorClassIdentifier: 
+  openingEffect: {fileID: 8563288951874899616, guid: 4b03ef7fd4f8948be8e0154bcb81d461, type: 3}
+  common:
+    closed: {fileID: 299805312565519819, guid: 7a724d33f66ed4b358656e3532ec9884, type: 3}
+    opening: {fileID: 1036834128455163487, guid: 4722058b21d824b6bb19c6f83b4f2db9, type: 3}
+    opened: {fileID: 5043464675799522978, guid: 13a07afeacb984ded9f7184a211e04e0, type: 3}
+    currency: 32
+    upgradeChance: 0.3
+    shadowTint: {r: 0.72, g: 0.88, b: 1, a: 1}
+  rare:
+    closed: {fileID: 7567865910670969690, guid: ff4bcdd9b15b847899f99055a073588a, type: 3}
+    opening: {fileID: 8530257535999487475, guid: 4dde2b95a5df94dc289948e18456ad79, type: 3}
+    opened: {fileID: 4691048150378654346, guid: ddef6efcb562c4a068d0ee0a15cac8ef, type: 3}
+    currency: 46
+    upgradeChance: 1
+    shadowTint: {r: 0.52, g: 0.76, b: 1, a: 1}
+  legendary:
+    closed: {fileID: 8442957467416967003, guid: e1a302d77574149dbbd1773b113dc41a, type: 3}
+    opening: {fileID: 3360943114717439020, guid: 31b5319bffe334d0aaadf85b5e67630a, type: 3}
+    opened: {fileID: 4248734462342238693, guid: f22cd6b256656450b85f796182df98f2, type: 3}
+    currency: 62
+    upgradeChance: 1
+    shadowTint: {r: 1, g: 0.75, b: 0.42, a: 1}
+  infantryCurrency: 10
+  guardCurrency: 25
+  shooterCurrency: 15
+  snowmanCurrency: 20
+  tutorialChestCurrency: 32
+  enemyChestChance: 0.12
+  rareChestChance: 0.22
+  legendaryChestChance: 0.04
+  interactReach: 1.25
+  chestClearance: 0.5
+  chestFallHeight: 2.6
+  chestFallDuration: 0.85
+  chestWorldSize: 1.28

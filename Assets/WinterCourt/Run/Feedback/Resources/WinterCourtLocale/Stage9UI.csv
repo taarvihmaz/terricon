@@ -1,0 +1,65 @@
+key,ru,kk,en
+stage9.menu.summary,Снежки против заводных щелкунчиков,Қар кесектері мен серіппелі шақылдақтар,Snowballs against clockwork nutcrackers
+stage9.menu.tutorial_on,Обучение включено,Оқыту қосулы,Tutorial on
+stage9.menu.tutorial_off,Обучение пропущено,Оқыту өткізіледі,Tutorial skipped
+stage9.hud.training,Обучение,Оқыту,Tutorial
+stage9.hud.wave_done,Волна {0} завершена,{0}-толқын аяқталды,Wave {0} cleared
+stage9.hud.next_wave,Следующая волна через,Келесі толқынға дейін,Next wave in
+stage9.hud.wave_number,Следующая волна через {0},Келесі толқын {0} сек. кейін,Next wave in {0}
+stage9.hud.remaining,Врагов: {0},Қарсылас: {0},Enemies: {0}
+stage9.hud.gate_ready,Северные ворота открыты,Солтүстік қақпа ашық,North gate open
+stage9.hud.gate_use,Войти в Ледяную шахту,Мұзды кенішке кіру,Enter the Frozen Mine
+stage9.hud.pause,Esc  Пауза,Esc  Кідіріс,Esc  Pause
+stage9.hud.shop,Tab  Мастерская,Tab  Шеберхана,Tab  Workshop
+stage9.hud.stamina,Выносливость,Төзім,Stamina
+stage9.hud.stamina_low,Мало выносливости,Төзім аз,Low stamina
+stage9.hud.dash_ready,Рывок готов,Серпіліс дайын,Dash ready
+stage9.hud.dash_wait,Рывок через {0} с,Серпіліс {0} с кейін,Dash in {0} s
+stage9.hud.dash_low,Рывок: мало сил,Серпіліске күш аз,Dash: low stamina
+stage9.hud.dash_active,Рывок,Серпіліс,Dashing
+stage9.hud.sprint,Бег,Жүгіру,Sprint
+stage9.hud.snowball_rock,С камнем,Тасы бар,Stone core
+stage9.hud.snowball_ice,Снежок,Қар кесегі,Snowball
+stage9.hud.preparing,Лепка,Дайындау,Packing
+stage9.hud.snowball_ready,Снежок готов,Қар кесегі дайын,Snowball ready
+stage9.hud.charging,Заряд,Қуат,Charge
+stage9.hud.full_charge,Полный заряд,Толық қуат,Full charge
+stage9.hud.boss_phase_1,Фаза I,I кезең,Phase I
+stage9.hud.boss_phase_2,Фаза II,II кезең,Phase II
+stage9.tutorial.move,Пройдите несколько шагов на WASD.,WASD пернелерімен бірнеше қадам жасаңыз.,Take a few steps with WASD.
+stage9.tutorial.sprint,Удерживайте Shift и двигайтесь. Бег расходует выносливость.,"Shift пернесін ұстап, жүгіріңіз. Жүгіру төзімді азайтады.",Hold Shift and move. Sprinting uses stamina.
+stage9.tutorial.dash,"Нажмите Space для рывка. Подождите восстановления выносливости, если её мало.","Серпіліс үшін Space басыңыз. Төзім аз болса, қалпына келгенін күтіңіз.","Press Space to dash. If stamina is low, give it a moment to recover."
+stage9.tutorial.charge,"Удерживайте ЛКМ. Сначала Orbi лепит снежок, затем накапливает заряд.","Тінтуірдің сол жақ түймесін ұстаңыз. Orbi қар кесегін жасап, қуат жинайды.",Hold the left mouse button to pack a snowball and build up charge.
+stage9.tutorial.throw,"Наведите мышь и отпустите ЛКМ. Победите противника, чтобы получить жетоны.","Қарсыласты көздеп, сол жақ түймені босатыңыз. Жеңсеңіз, жетон аласыз.",Aim and release the mouse button. Defeat the enemy to earn tokens.
+stage9.tutorial.chest,Подойдите к сундуку и нажмите E.,"Сандыққа жақындап, E пернесін басыңыз.",Approach the chest and press E.
+stage9.tutorial.buy,Откройте мастерскую на Tab и потратьте жетоны на доступное улучшение.,"Tab арқылы шеберхананы ашып, жетонға қолжетімді жетілдіру алыңыз.",Open the workshop with Tab and spend tokens on an available upgrade.
+stage9.settings.controls_move,WASD  Ходьба    Shift  Бег    Space  Рывок,WASD  Жүру    Shift  Жүгіру    Space  Серпіліс,WASD  Walk    Shift  Sprint    Space  Dash
+stage9.settings.controls_throw,Мышь  Прицел    ЛКМ  Снежок    E  Взаимодействие,Тінтуір  Көздеу    Сол жақ түйме  Қар кесегі    E  Әрекет,Mouse  Aim    LMB  Snowball    E  Interact
+stage9.settings.controls_other,Tab  Мастерская    Esc  Пауза и пропуск сцен,Tab  Шеберхана    Esc  Кідірту және көріністі өткізу,Tab  Workshop    Esc  Pause or skip a cutscene
+stage9.settings.tile_on,Вкл.,Қосулы,On
+stage9.settings.tile_off,Выкл.,Өшірулі,Off
+stage9.shop.snowball,Снежки,Қар кесектері,Snowballs
+stage9.shop.cryo,Лёд,Мұз,Frost
+stage9.shop.mechanical,Механика,Механика,Mechanics
+stage9.shop.experimental,Эксперименты,Тәжірибелер,Experiments
+stage9.shop.mobility,Бег и рывок,Жүгіру және серпіліс,Sprint and dash
+stage9.shop.stamina,Выносливость,Төзім,Stamina
+upgrade.mobility,Бег и рывок,Жүгіру және серпіліс,Sprint and dash
+upgrade.stamina,Выносливость,Төзім,Stamina
+stage9.shop.balance,Жетоны,Жетондар,Tokens
+stage9.shop.requires,Требуется,Қажет,Requires
+stage9.shop.available,Доступно,Қолжетімді,Available
+stage9.shop.acquired,Куплено: {0}/{1},Алынды: {0}/{1},Purchased: {0}/{1}
+stage9.shop.node_count,Доступно узлов: {0} из {1},Қолжетімді түйіндер: {0} / {1},Available nodes: {0} of {1}
+stage9.result.score,Очки,Ұпай,Score
+stage9.result.active,В игре,Ойын уақыты,Active time
+stage9.result.total,С кат-сценами,Көріністермен,With cutscenes
+stage9.result.enemies,Противники,Қарсылас,Enemies
+stage9.result.chests,Сундуки,Сандық,Chests
+stage9.result.upgrades,Покупки,Сатып алу,Purchases
+stage9.result.record,Рекорд,Рекорд,Best score
+loot.open,Открыть сундук,Сандықты ашу,Open chest
+hud.gears,Жетоны,Жетондар,Tokens
+hud.currency,Жетоны: {0},Жетондар: {0},Tokens: {0}
+controls.mouse_primary,левую кнопку мыши,тінтуірдің сол жақ түймесін,the left mouse button
+upgrade.prerequisites,Нужно предыдущее улучшение,Алдыңғы жетілдіру қажет,Requires an earlier upgrade

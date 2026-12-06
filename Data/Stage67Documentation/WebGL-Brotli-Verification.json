@@ -1,0 +1,24 @@
+{
+  "bytes": 79206640,
+  "quality": 5,
+  "files": [
+    {
+      "path": "/private/tmp/wintercourt-stage67/WebGL-Compressed/Build/WebGL.data.br",
+      "raw_bytes": 81380916,
+      "brotli_bytes": 72797563,
+      "raw_sha256": "e1a9dbe7473093e41c414acd6cf0f5b5b99226d1612ec9ace67b56fcdd913535"
+    },
+    {
+      "path": "/private/tmp/wintercourt-stage67/WebGL-Compressed/Build/WebGL.framework.js.br",
+      "raw_bytes": 330979,
+      "brotli_bytes": 73085,
+      "raw_sha256": "30abca5f83be115dcd92a80784ba3d7296ede3dfa5e049960068d448c957192d"
+    },
+    {
+      "path": "/private/tmp/wintercourt-stage67/WebGL-Compressed/Build/WebGL.wasm.br",
+      "raw_bytes": 22938137,
+      "brotli_bytes": 6304377,
+      "raw_sha256": "d223ae910f49c37aa319760f1d4eb6d32117e37223dbb58f0a913f449da0ea3f"
+    }
+  ]
+}

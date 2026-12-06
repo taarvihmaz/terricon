@@ -1,0 +1,554 @@
+fileFormatVersion: 2
+guid: b8c1d61a849454c1c9b6180c31a37b78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6898233350817416313
+    second: VFX.MuzzleFlash_0
+  - first:
+      213: -6508047589809971862
+    second: VFX.MuzzleFlash_1
+  - first:
+      213: 1098730925286041373
+    second: VFX.MuzzleFlash_2
+  - first:
+      213: 501316676671754387
+    second: VFX.MuzzleFlash_3
+  - first:
+      213: -2221832972612964622
+    second: VFX.MuzzleFlash_4
+  - first:
+      213: 2037398756841156903
+    second: VFX.MuzzleFlash_5
+  - first:
+      213: 4113369439556847245
+    second: VFX.MuzzleFlash_6
+  - first:
+      213: -828654182369807704
+    second: VFX.MuzzleFlash_7
+  - first:
+      213: -8314596640780089608
+    second: VFX.MuzzleFlash_8
+  - first:
+      213: 4556847658684074819
+    second: VFX.MuzzleFlash_9
+  - first:
+      213: 1751946482173822657
+    second: VFX.MuzzleFlash_10
+  - first:
+      213: -8491571043646596329
+    second: VFX.MuzzleFlash_11
+  - first:
+      213: -3142571950810867384
+    second: VFX.MuzzleFlash_12
+  - first:
+      213: -6137029461535469312
+    second: VFX.MuzzleFlash_13
+  - first:
+      213: 5679361887047114270
+    second: VFX.MuzzleFlash_14
+  - first:
+      213: -8245195498641092800
+    second: VFX.MuzzleFlash_15
+  - first:
+      213: -8265991883402905797
+    second: VFX.MuzzleFlash_16
+  - first:
+      213: 851904248595051243
+    second: VFX.MuzzleFlash_17
+  - first:
+      213: 1070891446682469655
+    second: VFX.MuzzleFlash_18
+  - first:
+      213: -54346795272897891
+    second: VFX.MuzzleFlash_19
+  - first:
+      213: 5506539296272303980
+    second: VFX.MuzzleFlash_20
+  - first:
+      213: 8489840928643526217
+    second: VFX.MuzzleFlash_21
+  - first:
+      213: 1268357704228027707
+    second: VFX.MuzzleFlash_22
+  - first:
+      213: 8078659749772054639
+    second: VFX.MuzzleFlash_23
+  - first:
+      213: 7192852214171682822
+    second: VFX.MuzzleFlash_24
+  - first:
+      213: -4066802656222635299
+    second: VFX.MuzzleFlash_25
+  - first:
+      213: -5493080606051752721
+    second: VFX.MuzzleFlash_26
+  - first:
+      213: -3482085494785690002
+    second: VFX.MuzzleFlash_27
+  - first:
+      213: -6386782908576723722
+    second: VFX.MuzzleFlash_28
+  - first:
+      213: 5798603577248129065
+    second: VFX.MuzzleFlash_29
+  - first:
+      213: 6130186131567668700
+    second: VFX.MuzzleFlash_30
+  - first:
+      213: 1676197406998585083
+    second: VFX.MuzzleFlash_31
+  - first:
+      213: -1611945972037045369
+    second: VFX.MuzzleFlash_32
+  - first:
+      213: -5579623471736283439
+    second: VFX.MuzzleFlash_33
+  - first:
+      213: -6239581807550213413
+    second: VFX.MuzzleFlash_34
+  - first:
+      213: 1272335859376508934
+    second: VFX.MuzzleFlash_35
+  - first:
+      213: -5635304402784468710
+    second: VFX.MuzzleFlash_36
+  - first:
+      213: 8751735392370375845
+    second: VFX.MuzzleFlash_37
+  - first:
+      213: -7137380508167941071
+    second: VFX.MuzzleFlash_38
+  - first:
+      213: 7070925974848099809
+    second: VFX.MuzzleFlash_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 43
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d181024efe3686a02b216e5600cdd4bf
+      internalID: -2023132740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f4200d147ab835a0e6c3fd8c3a7684
+      internalID: 1073404941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d203631e193f844cf17ad2b095326c
+      internalID: -1520919105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_004
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1188a5c26bc3326b0548ed2ee35514
+      internalID: -1651588737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_005
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 929c1db18ddc51e078fbd91573220b23
+      internalID: -918365663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9d903113632c22ded6a2f1010dd100
+      internalID: -1710691146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23bc15d6aa64234442f19b186f7795ae
+      internalID: -348090558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_008
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce9ddea3e07d2e47c30d40ec0e7e4638
+      internalID: -1571817186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_009
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44407cb34ded7e446c1f92021686c6cc
+      internalID: -1988635953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_010
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5040937311bfb9839328087ef943e9f6
+      internalID: 83407498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_011
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7f3742c59a663e92cfe3777798e401
+      internalID: -1544108644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VFX.MuzzleFlash_012
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25a6c25262c1bba63f5aa9733d7000df
+      internalID: 819537392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: abd03e78d46cd449b95575f936c73fc4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VFX.MuzzleFlash_001: -2023132740
+      VFX.MuzzleFlash_002: 1073404941
+      VFX.MuzzleFlash_003: -1520919105
+      VFX.MuzzleFlash_004: -1651588737
+      VFX.MuzzleFlash_005: -918365663
+      VFX.MuzzleFlash_006: -1710691146
+      VFX.MuzzleFlash_007: -348090558
+      VFX.MuzzleFlash_008: -1571817186
+      VFX.MuzzleFlash_009: -1988635953
+      VFX.MuzzleFlash_010: 83407498
+      VFX.MuzzleFlash_011: -1544108644
+      VFX.MuzzleFlash_012: 819537392
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: gamee-v3:VFX.MuzzleFlash:1152x384:6x2:12:43:0.5:0.5
+  assetBundleName: 
+  assetBundleVariant: 
